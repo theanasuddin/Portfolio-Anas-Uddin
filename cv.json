@@ -1,14 +1,14 @@
 {
   "basics": {
     "name": "Anas Uddin",
-    "label": "Software Engineer",
+    "label": "Software & Data Engineer",
     "image": "/anas_uddin_square.png",
     "email": "anasuddin44@gmail.com",
     "phone": "+358 449509309",
     "url": "https://www.linkedin.com/in/theanasuddin",
     "cv": "/anas_uddin_cv.pdf",
     "aiAssistant": "https://anas-uddin-ai.vercel.app/",
-    "summary": "Hi, I'm Anas Uddin, a software engineer and MSc Data Science (minor in Software, Web & Cloud Technologies) student at Tampere University. I'm passionate about building elegant, scalable, and meaningful digital solutions. Over the past four years, I've worked on enterprise-level projects for clients in Finland and Japan, delivering high-performing, maintainable systems using Java, Spring Boot, Angular, and modern web technologies.\n\nAlongside my studies, I currently work as a Research Assistant at Tampere University, where I contribute to research in database systems and data-driven computing.\n\nBeyond code, I'm deeply interested in design, aesthetics, and how technology can blend function with form, whether it's crafting clean architectures, intuitive interfaces, or visually balanced experiences. My approach to software engineering is driven by problem-solving, precision, and continuous learning, from debugging legacy systems to optimizing data-driven solutions.\n\nI'm now expanding my expertise at the intersection of software engineering and data science, aiming to create intelligent, human-centered systems that not only work efficiently but also feel intuitively right.",
+    "summary": "Hi, I'm Anas Uddin, a software engineer currently completing my MSc in Data Science (minor in Software, Web & Cloud Technologies) at Tampere University. I'm passionate about building elegant, scalable, and meaningful digital solutions. With nearly four years of professional software engineering experience, I've worked on enterprise-level projects for clients in Finland and Japan, delivering high-performing, maintainable systems using Java, Spring Boot, Angular, and modern web technologies.\n\nAlongside my studies, I worked as a Research Assistant at Tampere University within the Database Systems Research Group, contributing to the SECHA research project. My research and master's thesis focused on designing and evaluating a metadata-driven, LLM and configuration-based transformation engine for heterogeneous EV charging data integration, bringing together data engineering, data interoperability, scalable data processing, and applied artificial intelligence.\n\nBeyond code, I'm deeply interested in design, aesthetics, and how technology can blend function with form, whether it's crafting clean architectures, intuitive interfaces, or visually balanced experiences. My approach to software engineering is driven by problem-solving, precision, and continuous learning, from debugging legacy systems to optimizing data-driven solutions.\n\nI'm now building on my combined expertise in software engineering, data engineering, and data science, aiming to create intelligent, scalable, and human-centered systems that not only work efficiently but also feel intuitively right.",
     "theme": "default",
     "location": {
       "address": "",
@@ -53,7 +53,7 @@
         "url": "https://dbs-research.github.io/"
       },
       "startDate": "2026-05-15",
-      "endDate": null,
+      "endDate": "2026-11-15",
       "summary": "Research Assistant in the <a href='https://www.tuni.fi/en/tau/research/scaling-ev-charging-solutions-new-values-and-services-collaboration-networks-secha' target='_blank' rel='noopener noreferrer'>SECHA</a> (Scaling EV Charging Solutions for New Values and Services in Collaboration Networks) project, a €4M <a href='https://www.businessfinland.fi/en/' target='_blank' rel='noopener noreferrer'>Business Finland</a> Co-Innovation initiative coordinated by <a href='https://www.tuni.fi/en' target='_blank' rel='noopener noreferrer'>Tampere University</a> in collaboration with <a href='https://www.vttresearch.com/en' target='_blank' rel='noopener noreferrer'>VTT</a> and <a href='https://www.lut.fi/en' target='_blank' rel='noopener noreferrer'>LUT University</a>. The project focuses on enabling scalable, intelligent, and interoperable EV charging ecosystems by integrating heterogeneous data sources across industrial and grid partners.<br><br>My work focuses on EV charging data interoperability, where I contribute to designing and prototyping data integration frameworks that unify diverse partner systems into a coherent, scalable data platform. The role combines applied research and systems engineering, with an emphasis on energy-efficient data management, interoperability standards, and real-world data pipeline design within smart energy ecosystems.",
       "highlights": [
         "Research Assistant in the <a href='https://www.tuni.fi/en/tau/research/scaling-ev-charging-solutions-new-values-and-services-collaboration-networks-secha' target='_blank' rel='noopener noreferrer'>SECHA</a> (Scaling EV Charging Solutions for New Values and Services in Collaboration Networks) project, a €4M <a href='https://www.businessfinland.fi/en/' target='_blank' rel='noopener noreferrer'>Business Finland</a> Co-Innovation initiative coordinated by <a href='https://www.tuni.fi/en' target='_blank' rel='noopener noreferrer'>Tampere University</a> in collaboration with <a href='https://www.vttresearch.com/en' target='_blank' rel='noopener noreferrer'>VTT</a> and <a href='https://www.lut.fi/en' target='_blank' rel='noopener noreferrer'>LUT University</a>. The project focuses on enabling scalable, intelligent, and interoperable EV charging ecosystems by integrating heterogeneous data sources across industrial and grid partners.<br><br>My work focuses on EV charging data interoperability, where I contribute to designing and prototyping data integration frameworks that unify diverse partner systems into a coherent, scalable data platform. The role combines applied research and systems engineering, with an emphasis on energy-efficient data management, interoperability standards, and real-world data pipeline design within smart energy ecosystems."
@@ -198,24 +198,16 @@
       ],
       "featuredWorks": [
         "Blog Post: <a href='https://blogs.tuni.fi/studentambassadors/tampere-university/from-dhaka-to-tampere-the-day-i-finally-said-yes-to-my-dream/' target='_blank' rel='noopener noreferrer'><em>From Dhaka to Tampere: The Day I Finally Said 'Yes' to My Dream</em></a><br>Published on the official <a href='https://blogs.tuni.fi/studentambassadors/' target='_blank' rel='noopener noreferrer'>Tampere University Student Ambassadors Blog</a><br><br>A personal narrative highlighting my journey from Dhaka to Tampere, written to inspire and guide prospective international students by sharing authentic insights into the challenges, emotions, and excitement of pursuing studies in Finland.",
-
         "Blog Post: <a href='https://blogs.tuni.fi/studentambassadors/studentlife/a-love-letter-to-tampere/' target='_blank' rel='noopener noreferrer'><em>A Love Letter to Tampere</em></a><br>Published on the official <a href='https://blogs.tuni.fi/studentambassadors/' target='_blank' rel='noopener noreferrer'>Tampere University Student Ambassadors Blog</a><br><br>Co-authored with fellow ambassadors, this reflective blog post captures the essence of student life, personal growth, and cultural experiences in Tampere, providing authentic insights and inspiration for prospective students considering the university.",
-
         "Photo Carousel: <a href='https://www.instagram.com/tampereuni/p/DSaS-B0ir8X/' target='_blank' rel='noopener noreferrer'><em>Humans of TAU</em></a><br>Published on Tampere University's official <a href='https://www.instagram.com/tampereuni/' target='_blank' rel='noopener noreferrer'>Instagram</a><br><br>Humans of TAU is an Instagram photo carousel featuring students from diverse backgrounds at Tampere University, sharing honest reflections on why they chose TAU and what they've learned along the way. Through real voices and personal stories, it offers an authentic glimpse into student life, community, and learning beyond the classroom.",
-
         "Reel: <a href='https://www.instagram.com/reel/DUSq3ukCPX9/' target='_blank' rel='noopener noreferrer'><em>Finnish Phrases You'll Actually Use</em></a><br>Published on Tampere University's official <a href='https://www.instagram.com/tampereuni/' target='_blank' rel='noopener noreferrer'>Instagram</a><br><br>Co-created the Instagram reel 'Finnish Phrases You'll Actually Use' for Tampere University's Instagram page, featuring student interviews on commonly used Finnish words and phrases to help international students navigate everyday life. Contributed to ideation, on-campus filming, and content development.",
-
         "Blog Post: <a href='https://blogs.tuni.fi/studentambassadors/studentlife/finnish-friendships-101/' target='_blank' rel='noopener noreferrer'><em>Finnish Friendships 101</em></a><br>Published on the official <a href='https://blogs.tuni.fi/studentambassadors/' target='_blank' rel='noopener noreferrer'>Tampere University Student Ambassadors Blog</a><br><br>This blog post explores how friendships in Finland form slowly, quietly, and meaningfully. It combines personal storytelling, cultural insight, and humor to reflect authentic international student experiences, while highlighting community, diversity, and student life at Tampere University.",
-
         "Blog Post: <a href='https://blogs.tuni.fi/studentambassadors/studentlife/things-tau-taught-us-that-are-not-in-the-curriculum/' target='_blank' rel='noopener noreferrer'><em>Things TAU Taught Us That Are Not in the Curriculum</em></a><br>Published on the official <a href='https://blogs.tuni.fi/studentambassadors/' target='_blank' rel='noopener noreferrer'>Tampere University Student Ambassadors Blog</a><br><br>Co-authored a reflective blog post exploring the valuable lessons learned outside the formal curriculum at TAU, such as resilience, independence, time management, and cross-cultural collaboration, through personal experiences as an international student.",
-
         "Blog Post: <a href='https://blogs.tuni.fi/studentambassadors/studies/ai-tools-i-use-at-university-daily/' target='_blank' rel='noopener noreferrer'><em>AI Tools I Use at University Daily</em></a><br>Published on the official <a href='https://blogs.tuni.fi/studentambassadors/' target='_blank' rel='noopener noreferrer'>Tampere University Student Ambassadors Blog</a><br><br>Co-authored a blog post on the responsible use of AI in academic life. The piece explores how students from data science and social sciences use AI tools to support learning, enhance productivity, and maintain academic integrity in everyday studies.",
-
         "IG Takeover: <a href='https://www.instagram.com/p/DXOog_cEyNv/' target='_blank' rel='noopener noreferrer'><em>First Week vs Now at TAU</em></a><br>On Tampere University's official <a href='https://www.instagram.com/tampereuni/' target='_blank' rel='noopener noreferrer'>Instagram</a><br><br>I recently had the opportunity to take over the official Instagram account of Tampere University for one day, where I managed live content creation and audience engagement for the university's social media community.<br><br>During the takeover, I created and shared real-time Instagram Stories highlighting campus life, student experiences, and everyday moments at the university. I also actively engaged with followers by responding to questions about studies, student life, accommodation, and adjusting to life in Finland.<br><br>This experience allowed me to strengthen my skills in digital communication, content storytelling, and community engagement in a real-world setting. It was a valuable opportunity to connect with an international student audience, represent the university's voice, and create meaningful interactions through social media.",
-
         "Blog Post: <a href='https://blogs.tuni.fi/studentambassadors/studentlife/learning-the-finnish-way-one-awkward-moment-at-a-time/' target='_blank' rel='noopener noreferrer'><em>Learning the Finnish Way, One Awkward Moment at a Time</em></a><br>Published on the official <a href='https://blogs.tuni.fi/studentambassadors/' target='_blank' rel='noopener noreferrer'>Tampere University Student Ambassadors Blog</a><br><br>Co-authored and published a feature article for Tampere University's Student Ambassador Blog, using personal storytelling and cultural observations to document the journey of adapting to Finnish society as an international student.",
-
-        "Blog Post: <a href='https://blogs.tuni.fi/studentambassadors/studentlife/student-meals-at-tampere-university-everything-you-need-to-know/' target='_blank' rel='noopener noreferrer'><em>Student Meals at Tampere University: Everything You Need to Know</em></a><br>Published on the official <a href='https://blogs.tuni.fi/studentambassadors/' target='_blank' rel='noopener noreferrer'>Tampere University Student Ambassadors Blog</a><br><br>Co-authored an official Tampere University Student Ambassador blog article that helps students navigate campus dining services, meal subsidies, restaurant options, and dietary choices across university campuses. Conducted research, gathered information from multiple sources, and translated complex practical details into an accessible guide designed to improve the student experience."
+        "Blog Post: <a href='https://blogs.tuni.fi/studentambassadors/studentlife/student-meals-at-tampere-university-everything-you-need-to-know/' target='_blank' rel='noopener noreferrer'><em>Student Meals at Tampere University: Everything You Need to Know</em></a><br>Published on the official <a href='https://blogs.tuni.fi/studentambassadors/' target='_blank' rel='noopener noreferrer'>Tampere University Student Ambassadors Blog</a><br><br>Co-authored an official Tampere University Student Ambassador blog article that helps students navigate campus dining services, meal subsidies, restaurant options, and dietary choices across university campuses. Conducted research, gathered information from multiple sources, and translated complex practical details into an accessible guide designed to improve the student experience.",
+        "Reel: <a href='https://www.instagram.com/reel/DfpAsn1As2g/' target='_blank' rel='noopener noreferrer'><em>Can You Guess What We Study?</em></a><br>Published on Tampere University's official <a href='https://www.instagram.com/tampereuni/' target='_blank' rel='noopener noreferrer'>Instagram</a><br><br>Co-created an interactive Instagram Reel for Tampere University’s official social media channel, challenging students to guess our fields of study through visual clues before the final reveal. Designed around curiosity, student engagement, and creative storytelling, the reel showcases the diversity of academic disciplines in a fun and relatable way."
       ],
       "skills": [
         "Communication",
@@ -434,127 +426,202 @@
     {
       "name": "Java",
       "level": "",
-      "keywords": ["", ""]
+      "keywords": [
+        "",
+        ""
+      ]
     },
     {
       "name": "SpringFramework",
       "level": "",
-      "keywords": ["", ""]
+      "keywords": [
+        "",
+        ""
+      ]
     },
     {
       "name": "Python",
       "level": "",
-      "keywords": ["", ""]
+      "keywords": [
+        "",
+        ""
+      ]
     },
     {
       "name": "C",
       "level": "",
-      "keywords": ["", ""]
+      "keywords": [
+        "",
+        ""
+      ]
     },
     {
       "name": "HTML",
       "level": "",
-      "keywords": ["", ""]
+      "keywords": [
+        "",
+        ""
+      ]
     },
     {
       "name": "CSS",
       "level": "",
-      "keywords": ["", ""]
+      "keywords": [
+        "",
+        ""
+      ]
     },
     {
       "name": "JavaScript",
       "level": "",
-      "keywords": ["", ""]
+      "keywords": [
+        "",
+        ""
+      ]
     },
     {
       "name": "TypeScript",
       "level": "",
-      "keywords": ["", ""]
+      "keywords": [
+        "",
+        ""
+      ]
     },
     {
       "name": "Angular",
       "level": "",
-      "keywords": ["", ""]
+      "keywords": [
+        "",
+        ""
+      ]
     },
     {
       "name": "MariaDB",
       "level": "",
-      "keywords": ["", ""]
+      "keywords": [
+        "",
+        ""
+      ]
     },
     {
       "name": "PostgreSQL",
       "level": "",
-      "keywords": ["", ""]
+      "keywords": [
+        "",
+        ""
+      ]
     },
     {
       "name": "SQL",
       "level": "",
-      "keywords": ["", ""]
+      "keywords": [
+        "",
+        ""
+      ]
     },
     {
       "name": "JasperReports",
       "level": "",
-      "keywords": ["", ""]
+      "keywords": [
+        "",
+        ""
+      ]
     },
     {
       "name": "RabbitMQ",
       "level": "",
-      "keywords": ["", ""]
+      "keywords": [
+        "",
+        ""
+      ]
     },
     {
       "name": "PowerBuilder",
       "level": "",
-      "keywords": ["", ""]
+      "keywords": [
+        "",
+        ""
+      ]
     },
     {
       "name": "Git",
       "level": "",
-      "keywords": ["", ""]
+      "keywords": [
+        "",
+        ""
+      ]
     },
     {
       "name": "Jira",
       "level": "",
-      "keywords": ["", ""]
+      "keywords": [
+        "",
+        ""
+      ]
     },
     {
       "name": "Confluence",
       "level": "",
-      "keywords": ["", ""]
+      "keywords": [
+        "",
+        ""
+      ]
     },
     {
       "name": "Markdown",
       "level": "",
-      "keywords": ["", ""]
+      "keywords": [
+        "",
+        ""
+      ]
     },
     {
       "name": "Processing",
       "level": "",
-      "keywords": ["", ""]
+      "keywords": [
+        "",
+        ""
+      ]
     },
     {
       "name": "IntelliJIDEA",
       "level": "",
-      "keywords": ["", ""]
+      "keywords": [
+        "",
+        ""
+      ]
     },
     {
       "name": "Docker",
       "level": "",
-      "keywords": ["", ""]
+      "keywords": [
+        "",
+        ""
+      ]
     },
     {
       "name": "Jenkins",
       "level": "",
-      "keywords": ["", ""]
+      "keywords": [
+        "",
+        ""
+      ]
     },
     {
       "name": "VSCode",
       "level": "",
-      "keywords": ["", ""]
+      "keywords": [
+        "",
+        ""
+      ]
     },
     {
       "name": "Postman",
       "level": "",
-      "keywords": ["", ""]
+      "keywords": [
+        "",
+        ""
+      ]
     }
   ],
   "languages": [
@@ -576,19 +643,37 @@
     }
   ],
   "interests": [
-    { "name": "Fitness" },
-    { "name": "Nutrition" },
-    { "name": "Design" },
-    { "name": "Aesthetics" },
-    { "name": "Style" },
-    { "name": "Technology" },
-    { "name": "Programming" },
+    {
+      "name": "Fitness"
+    },
+    {
+      "name": "Nutrition"
+    },
+    {
+      "name": "Design"
+    },
+    {
+      "name": "Aesthetics"
+    },
+    {
+      "name": "Style"
+    },
+    {
+      "name": "Technology"
+    },
+    {
+      "name": "Programming"
+    },
     {
       "name": "Photography",
       "url": "https://anas-uddin-photography.vercel.app/"
     },
-    { "name": "Music" },
-    { "name": "Study" }
+    {
+      "name": "Music"
+    },
+    {
+      "name": "Study"
+    }
   ],
   "references": [
     {
@@ -635,7 +720,9 @@
       "category": "Academic",
       "isActive": true,
       "description": "Developed a web-based speed typing game consisting of 3 difficulty levels with a modern UI using web technologies to help players improve their typing speed and master the keyboard through fun, hosted on GitHub Pages.",
-      "highlights": ["Built with: HTML, CSS, Bootstrap, JavaScript, jQuery"],
+      "highlights": [
+        "Built with: HTML, CSS, Bootstrap, JavaScript, jQuery"
+      ],
       "url": "https://theanasuddin.github.io/typeRage/",
       "github": "https://github.com/theanasuddin/typeRage"
     },
@@ -644,7 +731,9 @@
       "category": "Academic",
       "isActive": false,
       "description": "Implemented a game AI agent using Deep reinforcement learning (deep RL) that learns how to play games from the environment with visionary input, trained with 50,000 episodes, good for single-player 2D games like Snake, Cartpole, etc.",
-      "highlights": ["Built with: Python, PyGame"],
+      "highlights": [
+        "Built with: Python, PyGame"
+      ],
       "url": "",
       "github": ""
     },
@@ -671,11 +760,24 @@
       "github": "https://github.com/theanasuddin/Smart-Road-Weather-Dashboard"
     },
     {
+      "name": "MovieLens 1M: Recommender Systems",
+      "category": "Academic",
+      "isActive": false,
+      "description": "Developed a reproducible movie recommendation framework using the MovieLens 1M dataset as part of a three-member team at Tampere University. Implemented and evaluated multiple recommendation algorithms from scratch, including collaborative filtering, matrix factorization, Bayesian Personalized Ranking (BPR), EASE, and content-based filtering.<br><br>The project explored hyperparameter optimization, statistical performance comparison, data sparsity, recommendation diversity, and popularity bias. It combined machine learning, data analysis, and rigorous experimental evaluation to investigate the trade-offs between recommendation accuracy, diversity, and catalogue coverage.",
+      "highlights": [
+        "Built with: Python, NumPy, Pandas, SciPy, Matplotlib, Scikit-learn, Pytest, PyYAML, OpenPyXL"
+      ],
+      "url": "",
+      "github": "https://github.com/theanasuddin/movielens-recsys"
+    },
+    {
       "name": "Yahtzee™",
       "category": "Personal",
       "isActive": true,
       "description": "Implemented a complete and self-contained single-player version of the classic probability dice game Yahtzee™ with Processing and OpenGL API, which allows the player to score for all 13 rounds found in the actual physical game.",
-      "highlights": ["Built with: Processing, OpenGL"],
+      "highlights": [
+        "Built with: Processing, OpenGL"
+      ],
       "url": "https://github.com/theanasuddin/Simplified-Version-of-Yahtzee/releases/tag/v1.0",
       "github": "https://github.com/theanasuddin/Simplified-Version-of-Yahtzee"
     },
@@ -684,7 +786,9 @@
       "category": "Personal",
       "isActive": true,
       "description": "Wrote a stationary shop management system with Java and Swing GUI widget toolkit API following Object-oriented programming (OOP) techniques that can help shopkeepers keep records of their product stocks by product enlisting, report viewing, keeping track of product purchase, sales to customers, etc.",
-      "highlights": ["Built with: Java, Swing API, Apache Ant"],
+      "highlights": [
+        "Built with: Java, Swing API, Apache Ant"
+      ],
       "url": "https://cutt.ly/rmkKuOs",
       "github": "https://github.com/theanasuddin/Stationary-Shop-Management"
     },
@@ -693,7 +797,9 @@
       "category": "Personal",
       "isActive": true,
       "description": "A minimal neon-noir arcade cannon game. Pull, aim, release. Built with Processing, for desktop and Android.",
-      "highlights": ["Built with: Processing, Java"],
+      "highlights": [
+        "Built with: Processing, Java"
+      ],
       "url": "https://cannoncraze.vercel.app/",
       "github": "https://github.com/theanasuddin/CannonCraze"
     },
@@ -702,7 +808,9 @@
       "category": "Personal",
       "isActive": true,
       "description": "It's an AI-powered personal assistant that enables natural conversations about a person's profile using the Google Gemini API. The application grounds responses in curated profile context, delivering accurate, context-aware answers while minimizing hallucinations. It demonstrates practical integration of Large Language Models (LLMs) with modern web technologies to build an intelligent, responsive conversational experience.",
-      "highlights": ["Built with: Google Gemini API, LLMs"],
+      "highlights": [
+        "Built with: Google Gemini API, LLMs"
+      ],
       "url": "https://anas-uddin-ai.vercel.app/",
       "github": "https://github.com/theanasuddin/Gemini-Context-Guard"
     }
