@@ -891,7 +891,16 @@
     },
     {
       "language": "Finnish",
-      "fluency": "Elementary - CEFR A2.2 Functional Elementary Proficiency"
+      "fluency": "Elementary - CEFR A2.2 Developing Basic Proficiency",
+      "studies": {
+        "institution": "Tampere University Language Centre",
+        "courses": "Finnish 1–6",
+        "ects": 15,
+        "classification": {
+          "label": "Finnish as a Second or Foreign Language",
+          "url": "https://opiskelijanopas.tuni.fi/en/tampere-university/studying-0/communication-and-language-studies/finnish-second-language"
+        }
+      }
     },
     {
       "language": "Hindi",

@@ -131,6 +131,31 @@ interface Education {
 interface Languages {
   language: Language;
   fluency: string;
+  /**
+   * Optional formal coursework behind the fluency claim. When present, one muted
+   * meta line renders under the language:
+   * "{institution} • {courses}, {ects} ECTS cr • {classification.label} ↗"
+   */
+  studies?: LanguageStudies;
+}
+
+interface LanguageStudies {
+  /** Teaching unit that awarded the credits. */
+  institution: string;
+  /** Completed course range as named on the transcript, e.g. "Finnish 1–6". */
+  courses: string;
+  /** ECTS credits earned; rendered as "{ects} ECTS cr", the unit Education uses. */
+  ects: number;
+  /**
+   * Official classification of the study attainment (label), linked to the
+   * institution's overview page for that study category, which lists the courses
+   * (url). Rendered as the evidence link (muted label + hue arrow), the same
+   * shape as Work/Volunteer `certificate`.
+   */
+  classification: {
+    label: string;
+    url: string;
+  };
 }
 
 type Language =
