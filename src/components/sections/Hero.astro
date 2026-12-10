@@ -14,7 +14,7 @@ import CV from "@/icons/CV.astro";
 import AIProfile from "@/icons/AIProfile.astro";
 import type { SocialIcon } from "@/types";
 
-const { name, label, image, location, profiles, phone, email, cv, aiAssistant } = basics;
+const { name, label, tagline, image, location, profiles, phone, email, cv, aiAssistant } = basics;
 const { city, region, nationality } = location;
 
 const SOCIAL_ICONS: SocialIcon = {
@@ -45,6 +45,7 @@ const printInfo = [email, phone, linkedUrl].filter(Boolean).join(" • ");
 				}
 			</div>
 			<h2>{label}</h2>
+			{tagline && <p class="tagline">{tagline}</p>}
 			<div class="flex items-center gap-2 pt-2 text-sm text-skin-muted">
 				<MapMarker />
 				{city}, {region}
@@ -133,6 +134,10 @@ const printInfo = [email, phone, linkedUrl].filter(Boolean).join(" • ");
 
 	h2 {
 		@apply text-balance text-base text-skin-muted print:text-lg;
+	}
+
+	.tagline {
+		@apply text-balance text-sm text-skin-muted;
 	}
 
 	img {

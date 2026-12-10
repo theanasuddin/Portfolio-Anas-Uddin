@@ -16,6 +16,8 @@ export interface CV {
 interface Basics {
   name: string;
   label: string;
+  /** Optional one-line focus statement rendered under `label` in the Hero. */
+  tagline?: string;
   image: string;
   email: string;
   phone: string;
