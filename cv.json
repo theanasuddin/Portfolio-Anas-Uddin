@@ -412,27 +412,27 @@
     }
   ],
   "skillPoints": [
-    "Programming & Backend: Java, Spring Framework (Spring Boot, Spring Data, Spring Security), Python, C",
-    "Frontend & Web: HTML, CSS, JavaScript, TypeScript, Angular",
-    "Databases & Reporting: MariaDB, PostgreSQL, SQL, JasperReports",
-    "Messaging & Integration: RabbitMQ",
+    "Languages: Java, Python, TypeScript, JavaScript, Scala, R, C, Bash",
+    "Backend & APIs: Spring Framework (Spring Boot, Spring Data, Spring Security, Spring Cloud OpenFeign), FastAPI, Node.js, Express, REST APIs, OpenAPI (Swagger), Maven",
+    "Frontend & Web: HTML, CSS, Angular, React, Next.js, Astro, Tailwind CSS, Material UI, Vite, Alpine.js, Bootstrap",
+    "Data Engineering & Big Data: Apache Spark (PySpark, Spark SQL, Structured Streaming, Spark Connect, MLlib), Delta Lake, Unity Catalog, Databricks, Apache Parquet, Apache Arrow, Pydantic, JSON Schema, YAML, MapReduce",
+    "Messaging & Data Integration: RabbitMQ, metadata-driven and configuration-based ETL (config-as-code), medallion architecture, canonical data modeling, schema validation, data lineage, idempotent pipelines",
+    "Databases & Reporting: MariaDB, PostgreSQL, MySQL, MongoDB, SQL, JasperReports",
+    "Machine Learning & Data Science: PyTorch (Lightning, Geometric), scikit-learn, NumPy, pandas, SciPy, statsmodels, Matplotlib, seaborn, Optuna, Hugging Face, Jupyter",
+    "Deep Learning & Modeling: CNNs, RNNs and LSTMs, Transformers, graph neural networks, GANs, VAEs, diffusion models, recommender systems, time series forecasting (ARIMA, TimesFM), statistical modeling (GLMs, survival analysis)",
+    "LLMs & Generative AI: Google Gemini API, Mistral AI, NVIDIA NIM, OpenAI-compatible APIs, open-weight LLMs (Phi-4, Gemma 3, Llama 3.1, Granite 4), prompt engineering, structured outputs, LLM evaluation and benchmarking, guardrails and prompt-injection defense",
+    "DevOps, Cloud & Deployment: Docker, Docker Compose, GitHub Actions, Jenkins, Vercel, Netlify, GitHub Pages, Azure Data Lake Storage, Linux (Ubuntu)",
+    "Testing & Code Quality: pytest, JUnit, Mocha, Chai, Ruff, mypy, ESLint, Prettier, pre-commit, Bandit",
+    "Version Control & Developer Tools: Git, GitHub, IntelliJ IDEA, VS Code, Postman, uv, Claude Code, GitHub Copilot",
+    "Project Management & Documentation: Jira, Confluence, Markdown, LaTeX (TikZ, PGFPlots, BibLaTeX)",
     "Legacy Systems & Migration: PowerBuilder → modern Java web stack",
-    "Version Control & Project Management: Git, Jira",
-    "Documentation & Collaboration: Confluence, Markdown",
-    "Visual Arts: Processing",
-    "Strengths: Problem-solving, clean coding, modular design, debugging, and delivering maintainable solutions"
+    "Desktop & Mobile Apps: Android (Gradle), Java Swing, Apache Ant",
+    "Visual Arts & Creative Coding: Processing (desktop and Android), interactive games and animations",
+    "Strengths: Problem-solving, clean coding, modular design, debugging, rigorous testing, reproducible research, clear technical documentation, and delivering maintainable solutions"
   ],
   "skills": [
     {
       "name": "Java",
-      "level": "",
-      "keywords": [
-        "",
-        ""
-      ]
-    },
-    {
-      "name": "SpringFramework",
       "level": "",
       "keywords": [
         "",
@@ -448,7 +448,63 @@
       ]
     },
     {
+      "name": "TypeScript",
+      "level": "",
+      "keywords": [
+        "",
+        ""
+      ]
+    },
+    {
+      "name": "JavaScript",
+      "level": "",
+      "keywords": [
+        "",
+        ""
+      ]
+    },
+    {
+      "name": "Scala",
+      "level": "",
+      "keywords": [
+        "",
+        ""
+      ]
+    },
+    {
+      "name": "R",
+      "level": "",
+      "keywords": [
+        "",
+        ""
+      ]
+    },
+    {
       "name": "C",
+      "level": "",
+      "keywords": [
+        "",
+        ""
+      ]
+    },
+    {
+      "name": "SpringFramework",
+      "level": "",
+      "keywords": [
+        "",
+        ""
+      ]
+    },
+    {
+      "name": "FastAPI",
+      "level": "",
+      "keywords": [
+        "",
+        ""
+      ]
+    },
+    {
+      "name": "Node",
       "level": "",
       "keywords": [
         "",
@@ -472,23 +528,79 @@
       ]
     },
     {
-      "name": "JavaScript",
-      "level": "",
-      "keywords": [
-        "",
-        ""
-      ]
-    },
-    {
-      "name": "TypeScript",
-      "level": "",
-      "keywords": [
-        "",
-        ""
-      ]
-    },
-    {
       "name": "Angular",
+      "level": "",
+      "keywords": [
+        "",
+        ""
+      ]
+    },
+    {
+      "name": "React",
+      "level": "",
+      "keywords": [
+        "",
+        ""
+      ]
+    },
+    {
+      "name": "Next",
+      "level": "",
+      "keywords": [
+        "",
+        ""
+      ]
+    },
+    {
+      "name": "AstroFramework",
+      "level": "",
+      "keywords": [
+        "",
+        ""
+      ]
+    },
+    {
+      "name": "Tailwind",
+      "level": "",
+      "keywords": [
+        "",
+        ""
+      ]
+    },
+    {
+      "name": "ApacheSpark",
+      "level": "",
+      "keywords": [
+        "",
+        ""
+      ]
+    },
+    {
+      "name": "Databricks",
+      "level": "",
+      "keywords": [
+        "",
+        ""
+      ]
+    },
+    {
+      "name": "ApacheParquet",
+      "level": "",
+      "keywords": [
+        "",
+        ""
+      ]
+    },
+    {
+      "name": "Pydantic",
+      "level": "",
+      "keywords": [
+        "",
+        ""
+      ]
+    },
+    {
+      "name": "RabbitMQ",
       "level": "",
       "keywords": [
         "",
@@ -512,6 +624,22 @@
       ]
     },
     {
+      "name": "MySQL",
+      "level": "",
+      "keywords": [
+        "",
+        ""
+      ]
+    },
+    {
+      "name": "MongoDB",
+      "level": "",
+      "keywords": [
+        "",
+        ""
+      ]
+    },
+    {
       "name": "SQL",
       "level": "",
       "keywords": [
@@ -528,7 +656,7 @@
       ]
     },
     {
-      "name": "RabbitMQ",
+      "name": "PyTorch",
       "level": "",
       "keywords": [
         "",
@@ -536,7 +664,95 @@
       ]
     },
     {
-      "name": "PowerBuilder",
+      "name": "ScikitLearn",
+      "level": "",
+      "keywords": [
+        "",
+        ""
+      ]
+    },
+    {
+      "name": "NumPy",
+      "level": "",
+      "keywords": [
+        "",
+        ""
+      ]
+    },
+    {
+      "name": "Pandas",
+      "level": "",
+      "keywords": [
+        "",
+        ""
+      ]
+    },
+    {
+      "name": "Jupyter",
+      "level": "",
+      "keywords": [
+        "",
+        ""
+      ]
+    },
+    {
+      "name": "GoogleGemini",
+      "level": "",
+      "keywords": [
+        "",
+        ""
+      ]
+    },
+    {
+      "name": "MistralAI",
+      "level": "",
+      "keywords": [
+        "",
+        ""
+      ]
+    },
+    {
+      "name": "Docker",
+      "level": "",
+      "keywords": [
+        "",
+        ""
+      ]
+    },
+    {
+      "name": "GitHubActions",
+      "level": "",
+      "keywords": [
+        "",
+        ""
+      ]
+    },
+    {
+      "name": "Jenkins",
+      "level": "",
+      "keywords": [
+        "",
+        ""
+      ]
+    },
+    {
+      "name": "Vercel",
+      "level": "",
+      "keywords": [
+        "",
+        ""
+      ]
+    },
+    {
+      "name": "Linux",
+      "level": "",
+      "keywords": [
+        "",
+        ""
+      ]
+    },
+    {
+      "name": "Pytest",
       "level": "",
       "keywords": [
         "",
@@ -545,6 +761,62 @@
     },
     {
       "name": "Git",
+      "level": "",
+      "keywords": [
+        "",
+        ""
+      ]
+    },
+    {
+      "name": "GitHub",
+      "level": "",
+      "keywords": [
+        "",
+        ""
+      ]
+    },
+    {
+      "name": "IntelliJIDEA",
+      "level": "",
+      "keywords": [
+        "",
+        ""
+      ]
+    },
+    {
+      "name": "VSCode",
+      "level": "",
+      "keywords": [
+        "",
+        ""
+      ]
+    },
+    {
+      "name": "Postman",
+      "level": "",
+      "keywords": [
+        "",
+        ""
+      ]
+    },
+    {
+      "name": "UV",
+      "level": "",
+      "keywords": [
+        "",
+        ""
+      ]
+    },
+    {
+      "name": "Claude",
+      "level": "",
+      "keywords": [
+        "",
+        ""
+      ]
+    },
+    {
+      "name": "GitHubCopilot",
       "level": "",
       "keywords": [
         "",
@@ -576,47 +848,31 @@
       ]
     },
     {
+      "name": "LaTeX",
+      "level": "",
+      "keywords": [
+        "",
+        ""
+      ]
+    },
+    {
+      "name": "PowerBuilder",
+      "level": "",
+      "keywords": [
+        "",
+        ""
+      ]
+    },
+    {
+      "name": "Android",
+      "level": "",
+      "keywords": [
+        "",
+        ""
+      ]
+    },
+    {
       "name": "Processing",
-      "level": "",
-      "keywords": [
-        "",
-        ""
-      ]
-    },
-    {
-      "name": "IntelliJIDEA",
-      "level": "",
-      "keywords": [
-        "",
-        ""
-      ]
-    },
-    {
-      "name": "Docker",
-      "level": "",
-      "keywords": [
-        "",
-        ""
-      ]
-    },
-    {
-      "name": "Jenkins",
-      "level": "",
-      "keywords": [
-        "",
-        ""
-      ]
-    },
-    {
-      "name": "VSCode",
-      "level": "",
-      "keywords": [
-        "",
-        ""
-      ]
-    },
-    {
-      "name": "Postman",
       "level": "",
       "keywords": [
         "",
