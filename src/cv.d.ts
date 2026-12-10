@@ -102,11 +102,24 @@ interface Certificates {
 }
 
 interface Publications {
+  /** Paper title; links to `url`. */
   name: string;
+  /** In paper order; the entry equal to `basics.name` is emphasised. */
+  authors: Array<string>;
+  /** Conference or journal, with location, e.g. "ICICT 2027, London, UK". */
+  venue: string;
+  /** Proceedings series, e.g. "Springer LNNS". */
   publisher: string;
+  /** Publication state, e.g. "Accepted for Oral Presentation". */
+  status: string;
+  /** Presentation or publication date; rendered as "Feb. 2027". */
   releaseDate: DateStr;
+  /** The paper itself (self-archived PDF or DOI). */
   url: string;
+  /** One-sentence plain-language contribution. */
   summary: string;
+  /** Evidence links, rendered like Work/Volunteer `certificate`. */
+  links: Array<{ label: string; url: string }>;
 }
 
 interface Education {

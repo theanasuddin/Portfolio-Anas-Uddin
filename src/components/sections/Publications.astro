@@ -1,0 +1,100 @@
+---
+import Section from "../Section.astro";
+import Arrow from "@/icons/Arrow.astro";
+
+import { basics, publications } from "@cv";
+
+const formatDate = (date: string | number | Date) => {
+  const d = new Date(date);
+  const monthNames = ["Jan.", "Feb.", "Mar.", "Apr.", "May.", "Jun.", "Jul.", "Aug.", "Sep.", "Oct.", "Nov.", "Dec."];
+  return `${monthNames[d.getMonth()]} ${d.getFullYear()}`;
+};
+---
+
+<Section className={Astro.props.className} title="Publications">
+  <ul class="space-y-4 py-3 print:space-y-0">
+    {
+      publications.map(({ name, authors, venue, publisher, status, releaseDate, url, summary, links }) => (
+        <li class="flex items-start">
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            width="24"
+            height="24"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            class="mr-2 hidden h-5 w-5 self-start md:inline-block print:hidden"
+          >
+            <path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z" />
+            <path d="M14 2v4a2 2 0 0 0 2 2h4" />
+            <path d="M10 9H8" />
+            <path d="M16 13H8" />
+            <path d="M16 17H8" />
+          </svg>
+
+          <div class="relative w-full">
+            <div class="flex flex-col-reverse sm:flex-row sm:items-baseline sm:justify-between sm:gap-2">
+              <h3 class="text-md">
+                <a
+                  target="_blank"
+                  rel="noopener"
+                  href={url}
+                  class="decoration-dotted underline-offset-[5px] hover:text-skin-hue hover:underline"
+                >
+                  {name}
+                </a>
+              </h3>
+              <time datetime={releaseDate} class="whitespace-nowrap text-xs text-skin-muted">{formatDate(releaseDate)}</time>
+            </div>
+            <p class="text-sm text-skin-muted">
+              {authors.map((author, i) => (
+                <>
+                  {author === basics.name ? <span class="font-semibold text-skin-base">{author}</span> : author}
+                  {i < authors.length - 1 && ", "}
+                </>
+              ))}
+            </p>
+            <p class="text-sm text-skin-muted">
+              <span class="whitespace-nowrap">{venue} <span class="px-1 text-skin-muted">&bull;</span></span>
+              <span class="whitespace-nowrap">{publisher} <span class="px-1 text-skin-muted">&bull;</span></span>
+              <span class="whitespace-nowrap">{status}</span>
+            </p>
+            <p class="mt-2 text-sm text-skin-base">{summary}</p>
+            <div class="mt-2 text-xs text-skin-muted print:hidden">
+              {links.map(({ label, url }, i) => (
+                <span class="whitespace-nowrap">
+                  <a
+                    href={url}
+                    target="_blank"
+                    rel="noopener"
+                    title={`View ${label}`}
+                    class="certificate-link inline-flex items-center gap-[6px] text-xs decoration-dotted underline-offset-[5px] text-skin-muted transition-colors hover:text-skin-hue"
+                  >
+                    <span class="certificate-label">{label}</span>
+                    <span class="certificate-arrow inline-block text-skin-hue transition ease-linear">
+                      <Arrow class="w-3 h-3" />
+                    </span>
+                  </a>
+                  {i < links.length - 1 && <span class="px-1 text-skin-muted">&bull;</span>}
+                </span>
+              ))}
+            </div>
+          </div>
+        </li>
+      ))
+    }
+  </ul>
+</Section>
+
+<style>
+  .certificate-label:hover + .certificate-arrow {
+    transform: translate(0.125rem, -0.125rem);
+  }
+
+  .certificate-arrow {
+    transition: transform 0.2s ease;
+  }
+</style>

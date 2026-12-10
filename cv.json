@@ -421,6 +421,40 @@
       "url": "https://ielts.org/take-a-test/test-types/ielts-academic-test"
     }
   ],
+  "publications": [
+    {
+      "name": "A Decision Support Demonstrator for Planning Electric Vehicle Charging Infrastructures",
+      "authors": [
+        "Anna Valkonen",
+        "Bingxiang Chen",
+        "Ville Heikkilä",
+        "Imanda Ramanayake",
+        "David Ramos-Salamanca",
+        "Anas Uddin",
+        "Toni Taipalus"
+      ],
+      "venue": "ICICT 2027, London, UK",
+      "publisher": "Springer LNNS",
+      "status": "Accepted for Oral Presentation",
+      "releaseDate": "2027-02-16",
+      "url": "/icict_2027_ev_charging_decision_support_demonstrator.pdf",
+      "summary": "An open, browser-based tool for early EV charging site planning that compares uncontrolled and smart charging under identical assumptions, revealing whether a site is limited by grid capacity, charger availability or concentrated demand.",
+      "links": [
+        {
+          "label": "Preprint (PDF)",
+          "url": "/icict_2027_ev_charging_decision_support_demonstrator.pdf"
+        },
+        {
+          "label": "Source Code",
+          "url": "https://github.com/secha-project/secha-ev-charging-data-demonstrator"
+        },
+        {
+          "label": "SECHA Project",
+          "url": "https://www.tuni.fi/en/tau/research/scaling-ev-charging-solutions-new-values-and-services-collaboration-networks-secha"
+        }
+      ]
+    }
+  ],
   "skillPoints": [
     "Languages: Java, Python, TypeScript, JavaScript, Scala, R, C, Bash",
     "Backend & APIs: Spring Framework (Spring Boot, Spring Data, Spring Security, Spring Cloud OpenFeign), FastAPI, Node.js, Express, REST APIs, OpenAPI (Swagger), Maven",
