@@ -1,0 +1,155 @@
+---
+// Shared timeline for Experience and Volunteer Experience, so both sections
+// look and behave identically. Text fields may carry author-written HTML links.
+import Arrow from "@/icons/Arrow.astro";
+import { formatMonth, sameMonth } from "@/lib/date";
+
+interface Entry {
+	name?: string;
+	position: string;
+	url?: string;
+	location?: string;
+	location_type?: string;
+	certificate?: { label: string; url: string };
+	startDate: string;
+	endDate?: string | null;
+	summary?: string;
+	responsibilities?: string[];
+	achievements?: string[];
+	featuredWorks?: string[];
+	skills?: string[];
+}
+
+interface Props {
+	entries: Entry[];
+	icons: Record<string, any>;
+	labels: Record<string, string>;
+	id: string;
+}
+
+const { entries, icons, labels, id } = Astro.props;
+
+const listClass = "text-skin-muted flex list-disc flex-col gap-2 [&>li]:ml-4 [&_a]:text-skin-hue [&_a:hover]:text-skin-hue/80 [&_em]:italic";
+---
+
+<ul class="flex flex-col">
+	{
+		entries.map(({ name, startDate, endDate, position, summary, responsibilities, achievements, featuredWorks, url, skills, location, location_type, certificate }, index) => {
+			const single = sameMonth(startDate, endDate);
+			const detailsId = `${id}-details-${index}`;
+			const details = [
+				{ title: "Responsibilities", items: responsibilities },
+				{ title: "Achievements", items: achievements },
+				{ title: "Featured Works", items: featuredWorks },
+			].filter(({ items }) => items && items.length > 0);
+
+			return (
+				<li class="relative max-sm:pl-4 print:py-2">
+					<div class="group relative grid pb-1 print:grid-cols-1 print:gap-1 print:pb-0 sm:grid-cols-12 sm:gap-8 md:gap-6">
+						<header class="relative mt-1 text-xs font-semibold sm:col-span-2">
+							{single ? (
+								<time datetime={startDate} class="whitespace-nowrap">{formatMonth(startDate)}</time>
+							) : (
+								<>
+									<span class="whitespace-nowrap"><time datetime={startDate}>{formatMonth(startDate)}</time> –</span>{" "}
+									<time datetime={endDate ?? undefined} class="whitespace-nowrap">{formatMonth(endDate)}</time>
+								</>
+							)}
+						</header>
+						<div class="relative flex flex-col pb-6 before:absolute before:-ml-6 before:mt-2 before:h-full before:w-px before:bg-skin-muted print:pb-0 print:before:hidden sm:col-span-10">
+							<div class="absolute mt-2 h-2 w-2 -translate-x-[1.71rem] rounded-full bg-skin-muted ring ring-skin-fill print:hidden" aria-hidden="true" />
+							<h3 class="group/link text-lg leading-tight print:text-base">
+								{position} <span>@</span>{" "}
+								{url ? (
+									<a class="whitespace-nowrap text-skin-hue" href={url} title={`Visit ${name}`} target="_blank" rel="noopener noreferrer">
+										{name}
+										<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor" class="ml-1 inline-block h-4 w-4 shrink-0 translate-y-px transition-transform group-hover/link:-translate-y-1 group-hover/link:translate-x-1 motion-reduce:transition-none print:hidden" aria-hidden="true">
+											<path fill-rule="evenodd" d="M5.22 14.78a.75.75 0 001.06 0l7.22-7.22v5.69a.75.75 0 001.5 0v-7.5a.75.75 0 00-.75-.75h-7.5a.75.75 0 000 1.5h5.69l-7.22 7.22a.75.75 0 000 1.06z" clip-rule="evenodd" />
+										</svg>
+									</a>
+								) : (
+									<span>{name}</span>
+								)}
+							</h3>
+							{(location || location_type || certificate) && (
+								<p class="mt-1 text-xs text-skin-muted">
+									{location}
+									{location && location_type && <span class="px-1" aria-hidden="true">&bull;</span>}
+									{location_type}
+									{certificate && (
+										<>
+											<span class="px-1" aria-hidden="true">&bull;</span>
+											<a href={certificate.url} target="_blank" rel="noopener noreferrer" title={`View ${certificate.label}`} class="certificate-link inline-flex items-center gap-[6px] text-skin-muted transition-colors hover:text-skin-hue">
+												<span class="certificate-label">{certificate.label}</span>
+												<span class="certificate-arrow text-skin-hue">
+													<Arrow />
+												</span>
+											</a>
+										</>
+									)}
+								</p>
+							)}
+							<div class="mt-4 flex flex-col gap-4 text-sm print:gap-0 print:text-xs" x-data="{ expanded: false }">
+								{summary && (
+									<div class="flex flex-col gap-1">
+										<h4>Summary:</h4>
+										<ul class={listClass}>
+											<li set:html={summary} />
+										</ul>
+									</div>
+								)}
+
+								{details.length > 0 && (
+									<>
+										<div
+											id={detailsId}
+											class="relative flex flex-col gap-4 after:pointer-events-none after:absolute after:bottom-0 after:h-12 after:w-full after:bg-gradient-to-t after:from-skin-hue after:content-[''] print:!h-auto print:gap-2 print:after:hidden"
+											:class="expanded ? 'after:hidden' : ''"
+											x-show="expanded"
+											x-collapse.min.50px
+										>
+											{details.map(({ title, items }) => (
+												<div class="flex flex-col gap-1">
+													<h4>{title}:</h4>
+													<ul class={listClass}>
+														{items!.map((item) => (
+															<li set:html={item} />
+														))}
+													</ul>
+												</div>
+											))}
+										</div>
+
+										<button type="button" @click="expanded = !expanded" :aria-expanded="expanded ? 'true' : 'false'" aria-expanded="false" aria-controls={detailsId} class="group/more flex w-fit cursor-pointer items-center justify-center gap-1.5 text-xs text-skin-muted underline transition-all hover:text-skin-base print:hidden">
+											<span x-text="expanded ? 'Show less' : 'Show more'">Show more</span>
+											<svg class="h-4 w-4 duration-200 ease-out group-hover/more:translate-y-0.5" :class="{ 'rotate-180': expanded }" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9" /></svg>
+										</button>
+									</>
+								)}
+
+								{skills && skills.length > 0 && (
+									<ul class="flex flex-wrap gap-2 print:hidden" aria-label="Skills and technologies">
+										{skills.map((skill) => {
+											const Icon = icons[skill];
+											return (
+												<li class="flex items-center gap-1 rounded-md border border-solid border-skin-hue/20 bg-skin-button-accent/20 px-2 py-0.5 text-xs text-skin-hue">
+													{Icon && <Icon />} <span>{labels[skill] ?? skill}</span>
+												</li>
+											);
+										})}
+									</ul>
+								)}
+							</div>
+						</div>
+					</div>
+				</li>
+			);
+		})
+	}
+</ul>
+
+<style>
+	li::marker {
+		@apply text-skin-hue;
+	}
+</style>

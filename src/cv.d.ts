@@ -18,6 +18,10 @@ interface Basics {
   label: string;
   /** Optional one-line focus statement rendered under `label` in the Hero. */
   tagline?: string;
+  /** Optional "open to work" line, shown as a status pill in the Hero. Remove to hide it. */
+  availability?: string;
+  /** Optional sentence above the buttons in the closing "Get in Touch" section. */
+  contactNote?: string;
   image: string;
   email: string;
   phone: string;
@@ -100,6 +104,7 @@ interface Certificates {
   name: string;
   date: DateStr;
   issuer: string;
+  /** Evidence link; leave empty ("") to show the title as plain text. */
   url: string;
 }
 
@@ -130,13 +135,19 @@ interface Education {
   area: string;
   studyType: string;
   startDate: DateStr;
-  endDate: DateStr;
+  endDate: DateStr | null;
   score: string;
   courses: Array<string>;
   location?: string;
   /**
    * When present, the completed ECTS credits for this degree are fetched live
    * from Koski and rendered as ", {completed}/{total} ECTS cr" after the area.
+   */
+  /** Thesis title, rendered under the degree. */
+  thesis?: string;
+  /**
+   * While `endDate` is null the completed credits are fetched live from Koski;
+   * once the degree has an end date the full `total` is shown statically.
    */
   liveEcts?: {
     total: number;
@@ -198,6 +209,12 @@ interface Projects {
   highlights: Highlight;
   url: string;
   github?: string;
+  /** Section the card is grouped under: Research, Professional, Academic or Personal. */
+  category: string;
+  /** Featured cards span the full grid width. */
+  featured?: boolean;
+  /** Extra evidence links shown under the description, e.g. several repositories. */
+  links?: Array<{ label: string; url: string }>;
 }
 
 interface Interests {

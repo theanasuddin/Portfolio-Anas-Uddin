@@ -85,26 +85,38 @@ import Theme from "@/icons/themeSwitch.astro";
 	</style>
 
 	<script>
-		// Apply the saved/system theme on load and keep <html> + storage in sync.
+		// The inline script in Layout paints the right theme before first render;
+		// this keeps <html>, the control and storage in sync afterwards.
 		const select = document.getElementById("themeSwitch") as HTMLSelectElement;
-		const storedTheme = localStorage.getItem("theme");
-		const systemTheme = window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+		const root = document.documentElement;
+		const systemDark = window.matchMedia("(prefers-color-scheme: dark)");
+		const stored = localStorage.getItem("theme");
+		const storedTheme = stored === "dark" || stored === "light" || stored === "system" ? stored : "system";
 
-		select.value = storedTheme !== null ? storedTheme : systemTheme;
+		select.value = storedTheme;
 
-		function updateTheme(value: string) {
-			const theme = value === "system" ? systemTheme : value;
-			document.documentElement.classList.remove("light", "dark");
-			document.documentElement.classList.add(theme);
-			localStorage.setItem("theme", value);
+		function applyTheme(value: string) {
+			const theme = value === "system" ? (systemDark.matches ? "dark" : "light") : value;
+			root.classList.remove("light", "dark");
+			root.classList.add(theme);
 		}
 
-		updateTheme(select.value);
+		applyTheme(select.value);
 
 		select.addEventListener("change", (event: Event) => {
 			const target = event.target as HTMLSelectElement;
-			updateTheme(target.value);
+			applyTheme(target.value);
+			localStorage.setItem("theme", target.value);
 		});
+
+		// "System" follows the OS live, e.g. when it switches to dark at sunset.
+		systemDark.addEventListener("change", () => {
+			if (select.value === "system") applyTheme("system");
+		});
+
+		// Print in light colors, then restore.
+		window.addEventListener("beforeprint", () => root.classList.remove("dark"));
+		window.addEventListener("afterprint", () => applyTheme(select.value));
 
 		// Register the custom dropdown as an Alpine component so the markup stays declarative.
 		type ThemeOption = { value: string; label: string };
@@ -122,7 +134,7 @@ import Theme from "@/icons/themeSwitch.astro";
 					return match ? match.label : "System";
 				},
 				init() {
-					this.value = storedTheme !== null ? storedTheme : systemTheme;
+					this.value = select.value;
 					select.addEventListener("change", () => {
 						this.value = select.value;
 					});

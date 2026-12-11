@@ -1,0 +1,42 @@
+---
+import Section from "../Section.astro";
+import Mail from "@/icons/Mail.astro";
+import CV from "@/icons/CV.astro";
+import LinkedIn from "@/icons/LinkedIn.astro";
+import { basics } from "@cv";
+
+const { name, email, cv, profiles, contactNote } = basics;
+const linkedIn = profiles.find(({ network }) => network === "LinkedIn")?.url;
+
+const button = "inline-flex items-center gap-2 rounded-md px-4 py-2 text-sm font-medium transition-colors duration-200 focus:outline-none focus-visible:ring-2 focus-visible:ring-skin-hue [&>svg]:size-4 [&>svg]:shrink-0";
+---
+
+<Section className={Astro.props.className} title="Get in Touch" id="contact">
+	{contactNote && <p class="max-w-prose text-base">{contactNote}</p>}
+	<div class="flex flex-wrap gap-3 pt-2">
+		{
+			email && (
+				<a href={`mailto:${email}`} class:list={[button, "bg-skin-button-accent text-skin-inverted hover:bg-skin-button-accent-hover"]}>
+					<Mail />
+					Email me
+				</a>
+			)
+		}
+		{
+			cv && (
+				<a href={cv} download target="_blank" rel="noopener noreferrer" title={`Download ${name}'s CV (PDF)`} class:list={[button, "bg-skin-button-muted text-skin-base ring-1 ring-inset ring-skin-muted hover:ring-skin-hue"]}>
+					<CV />
+					Download CV
+				</a>
+			)
+		}
+		{
+			linkedIn && (
+				<a href={linkedIn} target="_blank" rel="noopener noreferrer" class:list={[button, "bg-skin-button-muted text-skin-base ring-1 ring-inset ring-skin-muted hover:ring-skin-hue"]}>
+					<LinkedIn />
+					Connect on LinkedIn
+				</a>
+			)
+		}
+	</div>
+</Section>

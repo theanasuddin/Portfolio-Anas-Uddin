@@ -2,7 +2,7 @@
 @layer base {
   :root {
       --color-text-base: 0, 0, 0;
-      --color-text-muted: 115, 115, 115;
+      --color-text-muted: 107, 107, 107; /* 4.9:1 on the fill, WCAG AA */
       --color-text-inverted: 255, 255, 255;
       --color-fill: 245, 245, 245;
       --muted: 205, 205, 205;

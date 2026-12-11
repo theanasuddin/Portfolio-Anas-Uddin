@@ -57,7 +57,7 @@ const INTERESTS_LABELS: Record<string, string> = {
               <a
                 href={url}
                 target="_blank"
-                rel="noopener"
+                rel="noopener noreferrer"
                 title={`View ${name}`}
                 class="certificate-link inline-flex items-center gap-[6px] text-skin-muted decoration-dotted underline-offset-[5px] transition-colors hover:text-skin-hue"
               >
@@ -76,12 +76,3 @@ const INTERESTS_LABELS: Record<string, string> = {
   </ul>
 </Section>
 
-<style>
-  .certificate-label:hover + .certificate-arrow {
-    transform: translate(0.125rem, -0.125rem);
-  }
-
-  .certificate-arrow {
-    transition: transform 0.2s ease;
-  }
-</style>

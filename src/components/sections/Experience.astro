@@ -1,300 +1,115 @@
 ---
-import Section from "../Section.astro"
-import { work } from "@cv"
+import Section from "../Section.astro";
+import Timeline from "../Timeline.astro";
+import { work } from "@cv";
 
-import HTML from "@/icons/html.astro"
-import CSS from "@/icons/css.astro"
-import JavaScript from "@/icons/javascript.astro"
-import TypeScript from "@/icons/type.astro"
-import React from "@/icons/react.astro"
-import Node from "@/icons/node.astro"
-import MySQL from "@/icons/sql.astro"
-import Git from "@/icons/git.astro"
-import GitHub from "@/icons/GitHub.astro"
-import Tailwind from "@/icons/tailwind.astro"
-import Next from "@/icons/next.astro"
-import Swift from "@/icons/swift.astro"
-import SwiftUI from "@/icons/swiftui.astro"
-import Kotlin from "@/icons/kotlin.astro"
-import Flutter from "@/icons/flutter.astro"
-import Linux from "@/icons/Linux.astro"
-import Ubuntu from "@/icons/Ubuntu.astro"
-import RaspberryPi from "@/icons/RaspberryPi.astro"
-import OS from "@/icons/OS.astro"
-import Wordpress from "@/icons/Wordpress.astro"
-import Server from "@/icons/Server.astro"
-import DNS from "@/icons/DNS.astro"
-import Network from "@/icons/ComputerNetwork.astro"
-
-import Photoshop from "@/icons/Photoshop.astro"
-import Illustrator from "@/icons/Illustrator.astro"
-import Figma from "@/icons/Figma.astro"
-import Java from "@/icons/Java.astro"
+import Java from "@/icons/Java.astro";
+import SpringFramework from "@/icons/SpringFramework.astro";
+import Angular from "@/icons/Angular.astro";
+import SQL from "@/icons/SQLFile.astro";
+import MySQL from "@/icons/sql.astro";
+import PowerBuilder from "@/icons/PowerBuilder.astro";
+import PostgreSQL from "@/icons/PostgreSQL.astro";
+import MariaDB from "@/icons/MariaDB.astro";
+import JasperReports from "@/icons/JasperReports.astro";
+import RabbitMQ from "@/icons/RabbitMQ.astro";
+import Git from "@/icons/git.astro";
+import GitHub from "@/icons/GitHub.astro";
+import Gerrit from "@/icons/Gerrit.astro";
 import Jira from "@/icons/Jira.astro";
 import Confluence from "@/icons/Confluence.astro";
 import Markdown from "@/icons/Markdown.astro";
-import Gerrit from "@/icons/Gerrit.astro";
-import RabbitMQ from "@/icons/RabbitMQ.astro";
-import JasperReports from "@/icons/JasperReports.astro";
-import MariaDB from "@/icons/MariaDB.astro";
-import PostgreSQL from "@/icons/PostgreSQL.astro";
-import PowerBuilder from "@/icons/PowerBuilder.astro";
-import SQL from "@/icons/SQLFile.astro";
-import Angular from "@/icons/Angular.astro";
-import SpringFramework from "@/icons/SpringFramework.astro";
-import Arrow from "@/icons/Arrow.astro";
-import Link from "@/icons/Link.astro"
-import Flow from "@/icons/Flow.astro"
-import Globe from "@/icons/Globe.astro"
-import Database from "@/icons/Database.astro"
-import Cog from "@/icons/Cog.astro"
-import Doc from "@/icons/Doc.astro"
-import Microscope from "@/icons/Microscope.astro"
-import Bolt from "@/icons/Bolt.astro"
+import Linux from "@/icons/Linux.astro";
+import Ubuntu from "@/icons/Ubuntu.astro";
+import RaspberryPi from "@/icons/RaspberryPi.astro";
+import OS from "@/icons/OS.astro";
+import Wordpress from "@/icons/Wordpress.astro";
+import Server from "@/icons/Server.astro";
+import DNS from "@/icons/DNS.astro";
+import Network from "@/icons/ComputerNetwork.astro";
+import Photoshop from "@/icons/Photoshop.astro";
+import Illustrator from "@/icons/Illustrator.astro";
+import Figma from "@/icons/Figma.astro";
+import HTML from "@/icons/html.astro";
+import CSS from "@/icons/css.astro";
+import JavaScript from "@/icons/javascript.astro";
+import TypeScript from "@/icons/type.astro";
+import React from "@/icons/react.astro";
+import Node from "@/icons/node.astro";
+import Next from "@/icons/next.astro";
+import Tailwind from "@/icons/tailwind.astro";
+import Link from "@/icons/Link.astro";
+import Flow from "@/icons/Flow.astro";
+import Globe from "@/icons/Globe.astro";
+import Database from "@/icons/Database.astro";
+import Cog from "@/icons/Cog.astro";
+import Bolt from "@/icons/Bolt.astro";
+import Microscope from "@/icons/Microscope.astro";
+import Doc from "@/icons/Doc.astro";
 
 const SKILLS_ICONS: Record<string, any> = {
-  HTML,
-  CSS,
-  JavaScript,
-  TypeScript,
-  React,
-  Node,
-  MySQL,
-  Git,
-  GitHub,
-  Next,
-  Tailwind,
-  Swift,
-  SwiftUI,
-  Kotlin,
-  Flutter,
-  Linux,
-  Ubuntu,
-  RaspberryPi,
-  OS,
-  Wordpress,
-  Server,
-  DNS,
-  Network,
-  Photoshop,
-  Illustrator,
-  Figma,
-  Java,
-  Jira,
-  Confluence,
-  Markdown,
-  Gerrit,
-  RabbitMQ,
-  JasperReports,
-  MariaDB,
-  PostgreSQL,
-  PowerBuilder,
-  SQL,
-  Angular,
-  SpringFramework,
-  Link,
-  Flow,
-  Globe,
-  Database,
-  Cog,
-  Bolt,
-  Microscope,
-  Doc,
-}
+	Java,
+	SpringFramework,
+	Angular,
+	SQL,
+	MySQL,
+	PowerBuilder,
+	PostgreSQL,
+	MariaDB,
+	JasperReports,
+	RabbitMQ,
+	Git,
+	GitHub,
+	Gerrit,
+	Jira,
+	Confluence,
+	Markdown,
+	Linux,
+	Ubuntu,
+	RaspberryPi,
+	OS,
+	Wordpress,
+	Server,
+	DNS,
+	Network,
+	Photoshop,
+	Illustrator,
+	Figma,
+	HTML,
+	CSS,
+	JavaScript,
+	TypeScript,
+	React,
+	Node,
+	Next,
+	Tailwind,
+	Link,
+	Flow,
+	Globe,
+	Database,
+	Cog,
+	Bolt,
+	Microscope,
+	Doc,
+};
 
 const SKILL_LABELS: Record<string, string> = {
-  HTML: "HTML",
-  CSS: "CSS",
-  JavaScript: "JavaScript",
-  TypeScript: "TypeScript",
-  React: "React",
-  Node: "Node",
-  MySQL: "MySQL",
-  Git: "Git",
-  GitHub: "GitHub",
-  Next: "Next",
-  Tailwind: "Tailwind",
-  Swift: "Swift",
-  SwiftUI: "SwiftUI",
-  Kotlin: "Kotlin",
-  Flutter: "Flutter",
-  Linux: "Linux",
-  Ubuntu: "Ubuntu",
-  RaspberryPi: "Raspberry Pi",
-  OS: "OS",
-  Wordpress: "Wordpress",
-  Server: "Server",
-  DNS: "DNS",
-  Network: "Network",
-  Photoshop: "Photoshop",
-  Illustrator: "Illustrator",
-  Figma: "Figma",
-  Java: "Java",
-  Jira: "Jira",
-  Confluence: "Confluence",
-  Markdown: "Markdown",
-  Gerrit: "Gerrit",
-  RabbitMQ: "RabbitMQ",
-  JasperReports: "JasperReports",
-  MariaDB: "MariaDB",
-  PostgreSQL: "PostgreSQL",
-  PowerBuilder: "PowerBuilder",
-  SQL: "SQL",
-  Angular: "Angular",
-  SpringFramework: "Spring",
-  Link: "Data Interoperability & Data Integration",
-  Flow: "Data Engineering (ETL / ELT Pipelines)",
-  Globe: "Distributed Data Systems & Architecture Mapping",
-  Database: "Database Systems & Data Modeling",
-  Cog: "API Design & System Integration",
-  Bolt: "Smart Energy Systems & EV Charging Infrastructure",
-  Microscope: "Research Methods in Data-Intensive Systems",
-  Doc: "Technical Documentation & Academic Writing",
-}
+	SpringFramework: "Spring",
+	RaspberryPi: "Raspberry Pi",
+	Wordpress: "WordPress",
+	Node: "Node.js",
+	Next: "Next.js",
+	Link: "Data Interoperability & Data Integration",
+	Flow: "Data Engineering (ETL / ELT Pipelines)",
+	Globe: "Distributed Data Systems & Architecture Mapping",
+	Database: "Database Systems & Data Modeling",
+	Cog: "API Design & System Integration",
+	Bolt: "Smart Energy Systems & EV Charging Infrastructure",
+	Microscope: "Research Methods in Data-Intensive Systems",
+	Doc: "Technical Documentation & Academic Writing",
+};
 ---
+
 <Section className={Astro.props.className} title="Experience">
-  <ul class="flex flex-col">
-    {work.map(({ name, startDate, endDate, position, summary, responsibilities, achievements, url, skills, location, location_type, certificate }) => {
-      const formatDate = (date: string | number | Date) => {
-        if (!date) return "Present";
-        const d = new Date(date);
-        const monthNames = ["Jan.", "Feb.", "Mar.", "Apr.", "May.", "Jun.", "Jul.", "Aug.", "Sep.", "Oct.", "Nov.", "Dec."];
-        const month = monthNames[d.getMonth()];
-        const year = d.getFullYear();
-        return `${month} ${year}`;
-      };
-      const startFormatted = formatDate(startDate);
-      const endFormatted = endDate ? formatDate(endDate) : "Present";
-
-      return (
-        <li class="relative print:py-2">
-          <div class="group relative grid pb-1 print:pb-0 transition-all print:grid-cols-1 print:gap-1 sm:grid-cols-12 sm:gap-8 md:gap-6 lg:hover:!opacity-100 ">
-            <header class="relative mt-1 text-xs font-semibold sm:col-span-2">
-              <time datetime={startDate} data-title={startDate}>{startFormatted}</time> - <time datetime={endDate} data-title={endDate}>{endFormatted}</time>
-            </header>
-            <div class="relative flex flex-col pb-6 print:pb-0 before:-ml-6 sm:col-span-10 before:w-px print:before:hidden before:absolute before:bg-skin-muted before:h-full before:mt-2">
-            <div class="absolute w-2 h-2 bg-skin-muted rounded-full mt-2 -translate-x-[1.71rem] ring print:hidden ring-skin-fill"></div>
-              <h3>
-                <div class="inline-flex items-center text-lg print:text-base leading-tight group/link focus-visible:text-amber-500" aria-label="{position} - {company}">
-                  <span>{position} <span>@</span> 
-                  {url ? (
-                    <a class="text-skin-hue" href={url} title={`Visit ${name}`} target="_blank">{name}</a>
-                  ) : (
-                    <span>{name}</span>
-                  )}
-                  {url &&
-                    <span class="inline-block text-skin-hue print:[&>svg]:hidden">
-                      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor" class="inline-block w-4 h-4 ml-1 transition-transform translate-y-px shrink-0 group-hover/link:-translate-y-1 group-hover/link:translate-x-1 group-focus-visible/link:-translate-y-1 group-focus-visible/link:translate-x-1 motion-reduce:transition-none" aria-hidden="true">
-                        <path fill-rule="evenodd" d="M5.22 14.78a.75.75 0 001.06 0l7.22-7.22v5.69a.75.75 0 001.5 0v-7.5a.75.75 0 00-.75-.75h-7.5a.75.75 0 000 1.5h5.69l-7.22 7.22a.75.75 0 000 1.06z" clip-rule="evenodd"></path>
-                      </svg>
-                    </span>
-                  }
-                  </span>
-                </div>
-              </h3>
-              {(location || location_type || certificate) && (
-                <div class="text-xs text-skin-muted">
-                  {location} {location && location_type && '-'} {location_type}
-                  {certificate && (
-                    <>
-                      <span class="px-1 text-skin-muted">&bull;</span>
-                      <a
-                        href={certificate.url}
-                        target="_blank"
-                        rel="noopener"
-                        title={`View ${certificate.label}`}
-                        class="certificate-link inline-flex items-center gap-[6px] text-xs decoration-dotted underline-offset-[5px] text-skin-muted transition-colors hover:text-skin-hue"
-                      >
-                        <span class="certificate-label">{certificate.label}</span>
-                        <span class="certificate-arrow inline-block text-skin-hue transition ease-linear">
-                          <Arrow class="w-3 h-3" />
-                        </span>
-                      </a>
-                    </>
-                  )}
-                </div>
-              )}
-              <div class="mt-4  print:gap-0 flex flex-col gap-4 print:text-xs text-sm" x-data="{ expanded: false }">
-                {summary && (
-                  <div class="flex flex-col gap-1">
-                    <h4>Summary:</h4>
-                    <ul class="text-skin-muted [&>li]:ml-4 flex list-disc flex-col gap-2 [&>li>a]:text-skin-hue [&>li>a:hover]:text-skin-hue/80">
-                      {Array.isArray(summary) ? (
-                        summary.map(item => (
-                          {item}
-                        ))
-                      ) : (
-                        <li set:html={summary}></li>
-                      )}
-                    </ul>
-                  </div>
-                )}
-
-                {(responsibilities || achievements) &&  (
-                <div class="md:after:from-skin-hue dark:md:after:to-skin-hue/0  flex relative flex-col max-sm:!h-auto print:!h-auto gap-4 print:gap-2 md:after:bg-gradient-to-t md:after:absolute md:after:bottom-0 md:after:w-full print:after:hidden md:after:h-12 md:after:content-[''] " :class="expanded ? 'after:hidden' : ''" x-show="expanded" x-collapse.min.50px>
-                {responsibilities && (
-                  <div class="flex flex-col gap-1">
-                    <h4>Responsibilities:</h4>
-                    <ul class="text-skin-muted [&>li]:ml-4 flex list-disc flex-col gap-2 [&>li>a]:text-skin-hue [&>li>a:hover]:text-skin-hue/80">
-                      {responsibilities.map(responsibility => (
-                        <li set:html={responsibility}></li>
-                      ))}
-                    </ul>
-                  </div>
-                )}
-
-                {achievements && (
-                  <div class="flex flex-col gap-1">
-                    <h4>Achievements:</h4>
-                    <ul class="text-skin-muted [&>li]:ml-4 flex list-disc flex-col gap-2 [&>li>a]:text-skin-hue [&>li>a:hover]:text-skin-hue/80">
-                      {achievements.map(achievement => (
-                        <li set:html={achievement}></li>
-                      ))}
-                    </ul>
-                  </div>
-                )}
-                </div>
-                
-                <button @click="expanded = ! expanded" class="print:hidden group/more w-fit cursor-pointer items-center justify-center gap-1.5 text-xs underline text-skin-muted transition-all hover:text-skin-base flex">
-                  <span x-text="expanded ? 'Show less' : 'Show more'">Show more</span>
-                  <svg class="w-4 h-4 group-hover/more:translate-y-0.5 duration-200 ease-out" :class="{ 'rotate-180': expanded }" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
-                </button>
-
-
-                <ul class="flex print:hidden flex-wrap gap-2" aria-label="Technologies used">
-                  {skills && skills.map(skill => {
-                    const iconName = skill === "Next.js" ? "Next" : skill
-                    const Icon = SKILLS_ICONS[iconName]
-                    skill = SKILL_LABELS[iconName]
-                    return (
-                      <li class="bg-skin-button-accent/20 border-skin-hue/20 text-skin-hue print:p-0 print:bg-transparent print:text-zinc-800 flex gap-1 items-center border-solid print:border-none border rounded-md px-2 py-0.5 text-xs">
-                        {Icon && <Icon />} <span>{skill}</span>
-                      </li>
-                    )
-                  })}
-                </ul>
-)}
-              </div>
-            </div>
-        </div>
-        </li>
-      )
-    })}
-  </ul>  
+	<Timeline id="work" entries={work} icons={SKILLS_ICONS} labels={SKILL_LABELS} />
 </Section>
-<script defer src="https://cdn.jsdelivr.net/npm/@alpinejs/collapse@3.x.x/dist/cdn.min.js"></script>
-<script defer src="https://cdn.jsdelivr.net/npm/alpinejs@3.x.x/dist/cdn.min.js"></script>
-
-<style>
-  li::marker {
-    @apply text-skin-hue
-  }
-
-  .certificate-label:hover + .certificate-arrow {
-    transform: translate(0.125rem, -0.125rem);
-  }
-
-  .certificate-arrow {
-    transition: transform 0.2s ease;
-  }
-</style>

@@ -32,6 +32,8 @@ function withBuildNodeRuntime(adapter) {
 
 // https://astro.build/config
 export default defineConfig({
+  // Production URL: canonical link, social-preview images and structured data are built from it.
+  site: "https://anas-uddin.vercel.app",
   // Static-first: every page is prerendered by default. Only routes that opt out
   // with `export const prerender = false` (the /api/credits.json endpoint) run as
   // Vercel serverless functions.

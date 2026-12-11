@@ -1,6 +1,7 @@
-<div class="flex w-full max-w-7xl justify-center md:col-span-6 print:hidden">
-  <span
-    class="hover:decoration- group flex items-center gap-1 space-x-1 text-xs decoration-dotted underline-offset-4 transition group-hover:underline-offset-4"
-    >© {new Date().getFullYear()} Anas Uddin. All rights reserved.
-  </span>
-</div>
+---
+import { basics } from "@cv";
+---
+
+<footer class="flex w-full flex-col items-center gap-1 border-0 border-t border-solid border-skin-muted pt-8 text-center text-xs text-skin-muted max-sm:pb-16 lg:col-span-6 print:hidden">
+	<p class="text-xs">© {new Date().getFullYear()} {basics.name}. All rights reserved.</p>
+</footer>

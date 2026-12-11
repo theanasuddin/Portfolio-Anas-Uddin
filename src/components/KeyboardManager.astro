@@ -92,12 +92,12 @@ const profilesInfo = profiles.map(({ network, url }) => {
 	</div>
 </footer>
 
-<div class="footer-button no-print">
-	<svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-command" width="32" height="32" viewBox="0 0 24 24" stroke-width="1.5" stroke="#777" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<button type="button" class="footer-button no-print" aria-label="Open command palette">
+	<svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-command" width="28" height="28" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
 		<path stroke="none" d="M0 0h24v24H0z" fill="none"></path>
 		<path d="M7 9a2 2 0 1 1 2 -2v10a2 2 0 1 1 -2 -2h10a2 2 0 1 1 -2 2v-10a2 2 0 1 1 2 2h-10"></path>
 	</svg>
-</div>
+</button>
 
 <div id="hotkeypad" data-placeholder="Search Command" data-info={JSON.stringify(profilesInfo)} data-ai-assistant={aiAssistant}></div>
 
@@ -204,14 +204,17 @@ const profilesInfo = profiles.map(({ network, url }) => {
 		}
 
 		.footer-button {
-			background: #fff;
+			background: rgb(var(--color-button-muted));
+			color: rgb(var(--color-text-muted));
 			position: fixed;
-			border: 1px solid #eee;
-			right: 10px;
-			bottom: 10px;
+			z-index: 20;
+			border: 1px solid rgb(var(--muted));
+			right: 16px;
+			bottom: calc(16px + env(safe-area-inset-bottom));
 			width: 50px;
 			height: 50px;
 			border-radius: 50%;
+			box-shadow: 0 4px 16px rgb(0 0 0 / 0.12);
 			display: flex;
 			align-items: center;
 			justify-content: center;
@@ -245,18 +248,10 @@ const profilesInfo = profiles.map(({ network, url }) => {
 		--hotkeypad-bg-kbd: rgb(var(--muted));
 		--hotkeypad-bg-backdrop: rgb(var(--color-fill));
 		--hotkeypad-bg-container: rgb(var(--color-fill));
-		--hotkeypad-bg-item-hover: rgba(var(--color-text), 20%);
+		/* Theme variables switch with the site's .dark class, so the palette follows the chosen theme. */
+		--hotkeypad-bg-item-hover: rgba(var(--color), 0.1);
 		--hotkeypad-border-container: rgb(var(--muted));
 		--hotkeypad-border-container-hover: rgb(var(--color-fill));
-		--hotkeypad-fg-muted: rgb(var(--muted));
-		@media (prefers-color-scheme: dark) {
-			--hotkeypad-bg-kbd: rgb(var(--muted));
-			--hotkeypad-bg-backdrop: rgb(var(--color-fill));
-			--hotkeypad-bg-container: rgb(var(--color-fill));
-			--hotkeypad-bg-item-hover: rgba(var(--color), 10%);
-			--hotkeypad-border-container: rgb(var(--muted));
-			--hotkeypad-border-container-hover: rgb(var(--color-fill));
-			--hotkeypad-fg-muted: rgb(var(--color-text-base));
-		}
+		--hotkeypad-fg-muted: rgb(var(--color-text-muted));
 	}
 </style>

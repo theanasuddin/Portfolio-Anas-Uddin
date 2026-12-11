@@ -3,13 +3,15 @@
     "name": "Anas Uddin",
     "label": "Data & Software Engineer",
     "tagline": "Data integration, scalable pipelines and applied AI",
-    "image": "/anas_uddin_square.png",
+    "availability": "Open to data, software & AI roles",
+    "contactNote": "I'm open to data engineering, software engineering and applied AI roles. Email is the quickest way to reach me, and my CV has the full picture.",
+    "image": "/anas_uddin_square.webp",
     "email": "anasuddin44@gmail.com",
     "phone": "+358 449509309",
     "url": "https://www.linkedin.com/in/theanasuddin",
     "cv": "/anas_uddin_cv.pdf",
     "aiAssistant": "https://anas-uddin-ai.vercel.app/",
-    "summary": "Hi, I'm Anas Uddin, a software and data engineer completing my MSc in Data Science (minor in Software, Web & Cloud Technologies) at Tampere University. I'm passionate about building elegant, scalable, and meaningful digital solutions. With nearly four years of professional software engineering experience, I've worked on enterprise-level projects for clients in Finland and Japan, delivering high-performing, maintainable systems using Java, Spring Boot, Angular, and modern web technologies.\n\nAlongside my studies, I worked as a Research Assistant in the Database Systems Research Group at Tampere University, contributing to the SECHA research project. My master's thesis designed, built, and evaluated a metadata-driven, LLM-assisted transformation engine for heterogeneous EV charging data, using Python, Apache Spark, Delta Lake, and SQL. It integrated three structurally different data sources into one unified platform, turned most source changes into configuration edits instead of code releases, and showed how documenting data sources makes large language models far more accurate at drafting data mappings.\n\nBeyond code, I'm deeply interested in design, aesthetics, and how technology can blend function with form, whether it's crafting clean architectures, intuitive interfaces, or visually balanced experiences. My approach to software engineering is driven by problem-solving, precision, and continuous learning, from debugging legacy systems to optimizing data-driven solutions.\n\nI'm now looking for roles where I can combine software engineering, data engineering, and AI to build intelligent, scalable, and human-centered systems that not only work efficiently but also feel intuitively right.",
+    "summary": "Hi, I'm Anas Uddin, a software and data engineer who has recently completed an MSc in Data Science (minor in Software, Web & Cloud Technologies) at Tampere University. I'm passionate about building elegant, scalable, and meaningful digital solutions. With over four years of professional experience, I've worked on enterprise-level projects for clients in Finland and Japan, delivering high-performing, maintainable systems using Java, Spring Boot, Angular, and modern web technologies.\n\nDuring my master's studies, I worked as a Research Assistant in the Database Systems Research Group at Tampere University, contributing to the SECHA research project. My master's thesis designed, built, and evaluated a metadata-driven, LLM-assisted transformation engine for heterogeneous EV charging data, using Python, Apache Spark, Delta Lake, and SQL. It integrated three structurally different data sources into one unified platform, turned most source changes into configuration edits instead of code releases, and showed how documenting data sources makes large language models far more accurate at drafting data mappings.\n\nBeyond code, I'm deeply interested in design, aesthetics, and how technology can blend function with form, whether it's crafting clean architectures, intuitive interfaces, or visually balanced experiences. My approach to software engineering is driven by problem-solving, precision, and continuous learning, from debugging legacy systems to optimizing data-driven solutions.\n\nI'm now looking for roles where I can combine software engineering, data engineering, and AI to build intelligent, scalable, and human-centered systems that not only work efficiently but also feel intuitively right.",
     "theme": "default",
     "location": {
       "address": "",
@@ -46,7 +48,7 @@
     {
       "name": "Tampere University",
       "position": "Research Assistant",
-      "location_type": "On site (Full-time)",
+      "location_type": "On-site, Full-time",
       "location": "Tampere, Finland",
       "url": "https://www.tuni.fi/en",
       "certificate": {
@@ -66,7 +68,7 @@
         "Developed a reference interoperability framework for EV charging data exchange across stakeholders in the energy ecosystem.",
         "Collaborated with the <a href='https://dbs-research.github.io/' target='_blank' rel='noopener noreferrer'>Database Systems Research Group</a> (<a href='https://www.tuni.fi/en' target='_blank' rel='noopener noreferrer'>Tampere University</a>) on data-intensive system design, energy-efficient data management, and scalable pipeline architectures.",
         "Engaged with research and industry stakeholders within the <a href='https://www.tuni.fi/en/tau/research/scaling-ev-charging-solutions-new-values-and-services-collaboration-networks-secha' target='_blank' rel='noopener noreferrer'>SECHA</a> consortium to align technical solutions with real-world energy and mobility use cases.",
-        "Supported research outputs, including technical documentation, thesis work, and potential academic publications."
+        "Contributed to research outputs, including technical documentation, a Master's thesis, and a co-authored paper accepted for oral presentation at ICICT 2027."
       ],
       "achievements": [
         "Built and deployed a metadata-driven <a href='https://github.com/secha-project' target='_blank' rel='noopener noreferrer'>interoperability framework</a> on the university's <a href='https://spark.apache.org/' target='_blank' rel='noopener noreferrer'>Apache Spark</a>, <a href='https://delta.io/' target='_blank' rel='noopener noreferrer'>Delta Lake</a> and <a href='https://www.unitycatalog.io/' target='_blank' rel='noopener noreferrer'>Unity Catalog</a> platform, integrating 3 structurally different sources (a power quality meter vendor, a research platform and an EV charger manufacturer) into one canonical table.",
@@ -92,7 +94,7 @@
     {
       "name": "BJIT Ltd.",
       "position": "Software Engineer",
-      "location_type": "On site (Full-time)",
+      "location_type": "On-site, Full-time",
       "location": "Dhaka, Bangladesh",
       "url": "https://bjitgroup.com/",
       "certificate": {
@@ -113,7 +115,8 @@
         "Optimized system performance and data handling in both microservices (<a href='https://www.fikuro.fi/' target='_blank' rel='noopener noreferrer'>Fikuro ERP</a>) and monolithic (<a href='https://mealkun.jp/' target='_blank' rel='noopener noreferrer'>Mealkun</a>, RIMS) architectures."
       ],
       "achievements": [
-        "Successfully delivered critical modules for <a href='https://www.fikuro.fi/' target='_blank' rel='noopener noreferrer'>Fikuro ERP</a>, a high-performance ERP platform for Finnish manufacturing SMEs under <a href='https://www.visma.fi/' target='_blank' rel='noopener noreferrer'>Visma Finland</a>.",
+        "Named Best Performer of the Year (2023–2024) at BJIT for outstanding professional contribution.",
+        "Delivered critical modules for <a href='https://www.fikuro.fi/' target='_blank' rel='noopener noreferrer'>Fikuro ERP</a>, a high-performance ERP platform for Finnish manufacturing SMEs under <a href='https://www.visma.fi/' target='_blank' rel='noopener noreferrer'>Visma Finland</a>.",
         "Migrated and modernized the <a href='https://mealkun.jp/' target='_blank' rel='noopener noreferrer'>Mealkun</a> meal management system used by schools across Japan, improving system reliability and user experience.",
         "Led reporting and API migration efforts for RIMS, a chemical management system by <a href='https://www.shinetsu.co.jp/en/' target='_blank' rel='noopener noreferrer'>Shin-Etsu Chemical</a>, ensuring accurate data handling and modern compliance.",
         "Contributed to international collaboration success, bridging communication and technical standards between Finnish and Japanese teams.",
@@ -140,7 +143,7 @@
     {
       "name": "DVL Denim Ltd.",
       "position": "IT Executive",
-      "location_type": "Hybrid (Part-time)",
+      "location_type": "Hybrid, Part-time",
       "location": "Dhaka, Bangladesh",
       "url": "https://denimventure-bd.com/",
       "certificate": {
@@ -159,7 +162,7 @@
         "Developed and maintained the company's official website, ensuring consistent performance, usability, and brand alignment."
       ],
       "achievements": [
-        "Successfully introduced a low-cost, scalable storage solution that streamlined data management and improved team collaboration.",
+        "Introduced a low-cost, scalable storage solution that streamlined data management and improved team collaboration.",
         "Strengthened the company's digital presence through a functional, responsive, and easy-to-manage website.",
         "Gained in-depth experience in network systems and server configuration, complementing my core software engineering expertise."
       ],
@@ -183,7 +186,7 @@
     {
       "name": "Tampere University",
       "position": "Student Ambassador & Content Crew",
-      "location_type": "Hybrid (Part-time)",
+      "location_type": "Hybrid, Part-time",
       "location": "Tampere, Finland",
       "url": "https://tinyurl.com/student-ambassador-anas",
       "certificate": {
@@ -215,7 +218,7 @@
         "Blog Post: <a href='https://blogs.tuni.fi/studentambassadors/studentlife/finnish-friendships-101/' target='_blank' rel='noopener noreferrer'><em>Finnish Friendships 101</em></a><br>Published on the official <a href='https://blogs.tuni.fi/studentambassadors/' target='_blank' rel='noopener noreferrer'>Tampere University Student Ambassadors Blog</a><br><br>This blog post explores how friendships in Finland form slowly, quietly, and meaningfully. It combines personal storytelling, cultural insight, and humor to reflect authentic international student experiences, while highlighting community, diversity, and student life at Tampere University.",
         "Blog Post: <a href='https://blogs.tuni.fi/studentambassadors/studentlife/things-tau-taught-us-that-are-not-in-the-curriculum/' target='_blank' rel='noopener noreferrer'><em>Things TAU Taught Us That Are Not in the Curriculum</em></a><br>Published on the official <a href='https://blogs.tuni.fi/studentambassadors/' target='_blank' rel='noopener noreferrer'>Tampere University Student Ambassadors Blog</a><br><br>Co-authored a reflective blog post exploring the valuable lessons learned outside the formal curriculum at TAU, such as resilience, independence, time management, and cross-cultural collaboration, through personal experiences as an international student.",
         "Blog Post: <a href='https://blogs.tuni.fi/studentambassadors/studies/ai-tools-i-use-at-university-daily/' target='_blank' rel='noopener noreferrer'><em>AI Tools I Use at University Daily</em></a><br>Published on the official <a href='https://blogs.tuni.fi/studentambassadors/' target='_blank' rel='noopener noreferrer'>Tampere University Student Ambassadors Blog</a><br><br>Co-authored a blog post on the responsible use of AI in academic life. The piece explores how students from data science and social sciences use AI tools to support learning, enhance productivity, and maintain academic integrity in everyday studies.",
-        "IG Takeover: <a href='https://www.instagram.com/p/DXOog_cEyNv/' target='_blank' rel='noopener noreferrer'><em>First Week vs Now at TAU</em></a><br>On Tampere University's official <a href='https://www.instagram.com/tampereuni/' target='_blank' rel='noopener noreferrer'>Instagram</a><br><br>I recently had the opportunity to take over the official Instagram account of Tampere University for one day, where I managed live content creation and audience engagement for the university's social media community.<br><br>During the takeover, I created and shared real-time Instagram Stories highlighting campus life, student experiences, and everyday moments at the university. I also actively engaged with followers by responding to questions about studies, student life, accommodation, and adjusting to life in Finland.<br><br>This experience allowed me to strengthen my skills in digital communication, content storytelling, and community engagement in a real-world setting. It was a valuable opportunity to connect with an international student audience, represent the university's voice, and create meaningful interactions through social media.",
+        "IG Takeover: <a href='https://www.instagram.com/p/DXOog_cEyNv/' target='_blank' rel='noopener noreferrer'><em>First Week vs Now at TAU</em></a><br>On Tampere University's official <a href='https://www.instagram.com/tampereuni/' target='_blank' rel='noopener noreferrer'>Instagram</a><br><br>Took over Tampere University's official Instagram account for a day, creating real-time Stories on campus life, student experiences and everyday moments, and answering followers' questions about studies, accommodation and adjusting to life in Finland. Represented the university's voice to an international student audience while managing live content creation and audience engagement.",
         "Blog Post: <a href='https://blogs.tuni.fi/studentambassadors/studentlife/learning-the-finnish-way-one-awkward-moment-at-a-time/' target='_blank' rel='noopener noreferrer'><em>Learning the Finnish Way, One Awkward Moment at a Time</em></a><br>Published on the official <a href='https://blogs.tuni.fi/studentambassadors/' target='_blank' rel='noopener noreferrer'>Tampere University Student Ambassadors Blog</a><br><br>Co-authored and published a feature article for Tampere University's Student Ambassador Blog, using personal storytelling and cultural observations to document the journey of adapting to Finnish society as an international student.",
         "Blog Post: <a href='https://blogs.tuni.fi/studentambassadors/studentlife/student-meals-at-tampere-university-everything-you-need-to-know/' target='_blank' rel='noopener noreferrer'><em>Student Meals at Tampere University: Everything You Need to Know</em></a><br>Published on the official <a href='https://blogs.tuni.fi/studentambassadors/' target='_blank' rel='noopener noreferrer'>Tampere University Student Ambassadors Blog</a><br><br>Co-authored an official Tampere University Student Ambassador blog article that helps students navigate campus dining services, meal subsidies, restaurant options, and dietary choices across university campuses. Conducted research, gathered information from multiple sources, and translated complex practical details into an accessible guide designed to improve the student experience.",
         "Reel: <a href='https://www.instagram.com/reel/DfpAsn1As2g/' target='_blank' rel='noopener noreferrer'><em>Can You Guess What We Study?</em></a><br>Published on Tampere University's official <a href='https://www.instagram.com/tampereuni/' target='_blank' rel='noopener noreferrer'>Instagram</a><br><br>Co-created an interactive Instagram Reel for Tampere University’s official social media channel, challenging students to guess our fields of study through visual clues before the final reveal. Designed around curiosity, student engagement, and creative storytelling, the reel showcases the diversity of academic disciplines in a fun and relatable way."
@@ -233,7 +236,7 @@
     {
       "name": "ECER 2026",
       "position": "Conference Assistant",
-      "location_type": "On site (Part-time)",
+      "location_type": "On-site, Part-time",
       "location": "Tampere, Finland",
       "url": "https://eera-ecer.de/conferences/ecer-2026-tampere",
       "certificate": {
@@ -242,9 +245,9 @@
       },
       "startDate": "2026-08-17",
       "endDate": "2026-08-21",
-      "summary": "Volunteered as a Conference Assistant at the European Conference on Educational Research (ECER) 2026 in Tampere, Finland, held from August 17–21, 2026. ECER 2026 brought together 3,600+ participants from more than 80 countries, making it a major international event in educational research. The conference was organised by the European Educational Research Association (EERA) in collaboration with Tampere University and the City of Tampere. This experience gave me the opportunity to step outside my comfort zone, contribute to an international academic event, and see the conference environment from behind the scenes.",
+      "summary": "Volunteered as a Conference Assistant at the European Conference on Educational Research (ECER) 2026 in Tampere, Finland, held from August 17–21, 2026. ECER 2026 brought together 3,600+ participants from more than 80 countries, making it a major international event in educational research. The conference was organized by the European Educational Research Association (EERA) in collaboration with Tampere University and the City of Tampere. This experience gave me the opportunity to step outside my comfort zone, contribute to an international academic event, and see the conference environment from behind the scenes.",
       "highlights": [
-        "Volunteered as a Conference Assistant at the European Conference on Educational Research (ECER) 2026 in Tampere, Finland, held from August 17–21, 2026. ECER 2026 brought together 3,600+ participants from more than 80 countries, making it a major international event in educational research. The conference was organised by the European Educational Research Association (EERA) in collaboration with Tampere University and the City of Tampere. This experience gave me the opportunity to step outside my comfort zone, contribute to an international academic event, and see the conference environment from behind the scenes."
+        "Volunteered as a Conference Assistant at the European Conference on Educational Research (ECER) 2026 in Tampere, Finland, held from August 17–21, 2026. ECER 2026 brought together 3,600+ participants from more than 80 countries, making it a major international event in educational research. The conference was organized by the European Educational Research Association (EERA) in collaboration with Tampere University and the City of Tampere. This experience gave me the opportunity to step outside my comfort zone, contribute to an international academic event, and see the conference environment from behind the scenes."
       ],
       "responsibilities": [
         "Supported reception and assisted participants with general information and guidance.",
@@ -275,7 +278,7 @@
     {
       "name": "Tampere University",
       "position": "International Student Tutor, Exchange Students",
-      "location_type": "Hybrid (Part-time)",
+      "location_type": "Hybrid, Part-time",
       "location": "Tampere, Finland",
       "url": "https://www.tuni.fi/en",
       "startDate": "2026-08-01",
@@ -313,7 +316,8 @@
       "area": "M.Sc. in Data Science, Minor in Software, Web & Cloud Technologies",
       "studyType": "Master",
       "startDate": "2025-08-18",
-      "endDate": null,
+      "endDate": "2026-12-31",
+      "thesis": "Design and Evaluation of a Metadata-Driven, LLM and Configuration-Based Transformation Engine for Heterogeneous EV Charging Data Integration",
       "score": "",
       "courses": [],
       "location": "Tampere, Finland",
@@ -370,7 +374,7 @@
     {
       "name": "Tampere University International Advancement Scholarship",
       "date": "2026-10-01",
-      "issuer": "Received a €1,500 scholarship from Tampere University for completing at least 60 ECTS credits during the first academic year of my MSc in Data Science, recognising strong academic progress.",
+      "issuer": "Received a €1,500 scholarship from Tampere University for completing at least 60 ECTS credits during the first academic year of my MSc in Data Science, recognizing strong academic progress.",
       "url": "https://opiskelijanopas.tuni.fi/en/tampere-university/study-right-and-annual-enrolment/tuition-fees-and-scholarships/scholarships-fee-paying-students-admitted-2025-or-earlier"
     },
     {
@@ -401,13 +405,13 @@
       "name": "Cum Laude",
       "date": "2023-07-01",
       "issuer": "Graduated with distinction (Cum Laude) for excellent academic performance at North South University.",
-      "url": "https://en.wiktionary.org/wiki/cum_laude"
+      "url": ""
     },
     {
       "name": "The Google FooBar Challenge",
       "date": "2023-03-01",
       "issuer": "Challenged by Google FooBar and successfully completed all levels.",
-      "url": "https://www.google.com/about/careers/applications/"
+      "url": ""
     },
     {
       "name": "Regional Champion - BdMOC Mathematical Olympiad 2009",
@@ -993,6 +997,32 @@
   ],
   "projects": [
     {
+      "name": "SECHA EV Charging Data Interoperability Framework",
+      "category": "Research",
+      "featured": true,
+      "isActive": false,
+      "description": "The system behind my Master's thesis: a metadata-driven engine that turns raw data from three structurally different EV charging and power quality sources into one canonical Delta Lake table on Tampere University's Spark platform. All vendor logic lives in validated configuration instead of code, so 8 of 11 tested source changes needed only a configuration edit. It transformed 72M+ source records into 359M standardized rows with complete record accounting, and an LLM-assisted mapping workflow showed that documenting a source's naming conventions raises mapping accuracy from 38–56% to 78–84%.",
+      "highlights": [
+        "Built with: Python, Apache Spark, Delta Lake, Unity Catalog, Pydantic, JSON Schema, YAML, pytest, Mistral AI, NVIDIA NIM"
+      ],
+      "links": [
+        {
+          "label": "Ingestion",
+          "url": "https://github.com/secha-project/secha-ingestion"
+        },
+        {
+          "label": "Metadata (config-as-code)",
+          "url": "https://github.com/secha-project/secha-metadata"
+        },
+        {
+          "label": "Transform engine",
+          "url": "https://github.com/secha-project/secha-transform"
+        }
+      ],
+      "url": "",
+      "github": ""
+    },
+    {
       "name": "Fikuro",
       "category": "Professional",
       "isActive": true,
@@ -1007,7 +1037,7 @@
       "name": "Mealkun",
       "category": "Professional",
       "isActive": true,
-      "description": "Migrated legacy system to modern web stack and added reporting features to streamline school meal management in Japan.",
+      "description": "Migrated a legacy system to a modern web stack and added reporting features to streamline school meal management across Japan.",
       "highlights": [
         "Built with: Java, Spring Boot, Angular, PostgreSQL, JasperReports, PowerBuilder"
       ],
@@ -1029,7 +1059,7 @@
       "name": "typeRage",
       "category": "Academic",
       "isActive": true,
-      "description": "Developed a web-based speed typing game consisting of 3 difficulty levels with a modern UI using web technologies to help players improve their typing speed and master the keyboard through fun, hosted on GitHub Pages.",
+      "description": "A web-based speed typing game with three difficulty levels and a modern UI that helps players improve their typing speed and master the keyboard through play. Hosted on GitHub Pages.",
       "highlights": [
         "Built with: HTML, CSS, Bootstrap, JavaScript, jQuery"
       ],
@@ -1040,7 +1070,7 @@
       "name": "Game AI Agent",
       "category": "Academic",
       "isActive": false,
-      "description": "Implemented a game AI agent using Deep reinforcement learning (deep RL) that learns how to play games from the environment with visionary input, trained with 50,000 episodes, good for single-player 2D games like Snake, Cartpole, etc.",
+      "description": "A game-playing agent built with deep reinforcement learning that learns directly from raw visual (pixel) input. Trained over 50,000 episodes, it suits single-player 2D games such as Snake and CartPole.",
       "highlights": [
         "Built with: Python, PyGame"
       ],
@@ -1051,9 +1081,9 @@
       "name": "EduChat: Smart AI Tutor",
       "category": "Academic",
       "isActive": false,
-      "description": "EduChat is an AI enhanced learning support system integrated into Tampere University's Plussa LMS. It combines a Retrieval Augmented Generation (RAG) pipeline with an on premises Large Language Model (LLM) to deliver context aware assistance, conversational learning exercises and teacher oriented analytics.<br><br>Our team continued development on top of the existing EduChat codebase and delivered several major features during the Spring 2026 iteration. These included an improved Chat Exercise configuration workflow, the EduLens teacher dashboard with keyword analytics, public channel engagement metrics, a notification and email workflow, multi format file support, and multiple usability improvements across the system.<br><br>The project followed Scrum with six development sprints and a dedicated QA sprint. We expanded the automated test suite to around 500 test cases, improved frontend and backend stability, and ensured full integration with Plussa through LTI based authentication. The final system was deployed in the TUNI environment and validated through customer sprint reviews.<br><br>Team size: 6<br>My role: Test Manager responsible for test strategy, automated testing, documentation and feature development for public chat usability.",
+      "description": "An AI learning assistant integrated into Tampere University's Plussa LMS, combining a Retrieval-Augmented Generation (RAG) pipeline with an on-premises LLM for context-aware help, conversational exercises and teacher analytics.<br><br>Over six Scrum sprints and a QA sprint, our team of six shipped an improved chat exercise workflow, the EduLens teacher dashboard with keyword analytics and engagement metrics, notification workflows and multi-format file support, grew the automated test suite to around 500 tests, and deployed the system in the TUNI environment.<br><br>My role: Test Manager, owning test strategy, automated testing and documentation, plus feature work on public chat usability.",
       "highlights": [
-        "Built with: React, TypeScript, Vite, Material UI, Chart.js, Recharts, Django, Python, Django REST Framework, Django Channels, PostgreSQL, pgvector, Docker, Docker Compose, GitLab, VS Code, Postman, Thunder Client, Jest, React Testing Library, Django Test Framework, ESLint, Prettier, flake8, pylint, TUNI on premises LLM service, LTI authentication, Plussa LMS infrastructure"
+        "Built with: React, TypeScript, Material UI, Django, Django REST Framework, PostgreSQL, pgvector, Docker, Jest, React Testing Library, LTI, On-premises LLM"
       ],
       "url": "",
       "github": ""
@@ -1062,9 +1092,9 @@
       "name": "Smart Road Weather Dashboard",
       "category": "Academic",
       "isActive": false,
-      "description": "The Smart Road Weather Dashboard is a lightweight, web-based platform that combines real-time data from Digitraffic and the Finnish Meteorological Institute (FMI) to present live road, traffic, and weather conditions across Finland in one intuitive interface. Through interactive maps, live traffic cameras, weather forecasts, safety alerts, and historical analytics, it enables safer, smarter travel decisions.",
+      "description": "A lightweight web platform that combines real-time data from Digitraffic and the Finnish Meteorological Institute (FMI) to show live road, traffic and weather conditions across Finland in one place, with interactive maps, live traffic cameras, forecasts, safety alerts and historical analytics.",
       "highlights": [
-        "Built with: React, Redux, Material UI, Recharts, Leaflet, Java Spring Boot, Docker, Digitraffic API, FMI API, Open-Meteo API"
+        "Built with: React, Redux, Material UI, Recharts, Leaflet, Spring Boot, Docker, Digitraffic API, FMI API, Open-Meteo API"
       ],
       "url": "",
       "github": "https://github.com/theanasuddin/Smart-Road-Weather-Dashboard"
@@ -1073,9 +1103,9 @@
       "name": "MovieLens 1M: Recommender Systems",
       "category": "Academic",
       "isActive": false,
-      "description": "Developed a reproducible movie recommendation framework using the MovieLens 1M dataset as part of a three-member team at Tampere University. Implemented and evaluated multiple recommendation algorithms from scratch, including collaborative filtering, matrix factorization, Bayesian Personalized Ranking (BPR), EASE, and content-based filtering.<br><br>The project explored hyperparameter optimization, statistical performance comparison, data sparsity, recommendation diversity, and popularity bias. It combined machine learning, data analysis, and rigorous experimental evaluation to investigate the trade-offs between recommendation accuracy, diversity, and catalogue coverage.",
+      "description": "A reproducible recommendation framework on the MovieLens 1M dataset, built in a three-person team. We implemented collaborative filtering, matrix factorization, Bayesian Personalized Ranking (BPR), EASE and content-based filtering from scratch.<br><br>Evaluated the trade-offs between accuracy, diversity and catalog coverage through hyperparameter optimization, statistical comparison, and analyses of data sparsity and popularity bias.",
       "highlights": [
-        "Built with: Python, NumPy, Pandas, SciPy, Matplotlib, Scikit-learn, Pytest, PyYAML, OpenPyXL"
+        "Built with: Python, NumPy, pandas, SciPy, Matplotlib, scikit-learn, pytest, PyYAML, OpenPyXL"
       ],
       "url": "",
       "github": "https://github.com/theanasuddin/movielens-recsys"
@@ -1084,7 +1114,7 @@
       "name": "Yahtzee™",
       "category": "Personal",
       "isActive": true,
-      "description": "Implemented a complete and self-contained single-player version of the classic probability dice game Yahtzee™ with Processing and OpenGL API, which allows the player to score for all 13 rounds found in the actual physical game.",
+      "description": "A complete single-player version of the classic probability dice game Yahtzee™, built with Processing and OpenGL, with scoring for all 13 rounds of the physical game. Includes a desktop installer.",
       "highlights": [
         "Built with: Processing, OpenGL"
       ],
@@ -1092,14 +1122,14 @@
       "github": "https://github.com/theanasuddin/Simplified-Version-of-Yahtzee"
     },
     {
-      "name": "Stationary Shop Management",
+      "name": "Stationery Shop Management",
       "category": "Personal",
-      "isActive": true,
-      "description": "Wrote a stationary shop management system with Java and Swing GUI widget toolkit API following Object-oriented programming (OOP) techniques that can help shopkeepers keep records of their product stocks by product enlisting, report viewing, keeping track of product purchase, sales to customers, etc.",
+      "isActive": false,
+      "description": "A Java Swing desktop application, designed with object-oriented principles, that helps shopkeepers manage product stock, purchases, sales to customers and reports.",
       "highlights": [
-        "Built with: Java, Swing API, Apache Ant"
+        "Built with: Java, Swing, Apache Ant"
       ],
-      "url": "https://cutt.ly/rmkKuOs",
+      "url": "",
       "github": "https://github.com/theanasuddin/Stationary-Shop-Management"
     },
     {
@@ -1108,7 +1138,7 @@
       "isActive": true,
       "description": "A minimal neon-noir arcade cannon game. Pull, aim, release. Built with Processing, for desktop and Android.",
       "highlights": [
-        "Built with: Processing, Java"
+        "Built with: Processing, Java, Android"
       ],
       "url": "https://cannoncraze.vercel.app/",
       "github": "https://github.com/theanasuddin/CannonCraze"
@@ -1117,9 +1147,9 @@
       "name": "AI Profile Assistant",
       "category": "Personal",
       "isActive": true,
-      "description": "It's an AI-powered personal assistant that enables natural conversations about a person's profile using the Google Gemini API. The application grounds responses in curated profile context, delivering accurate, context-aware answers while minimizing hallucinations. It demonstrates practical integration of Large Language Models (LLMs) with modern web technologies to build an intelligent, responsive conversational experience.",
+      "description": "A security-first AI assistant that answers questions about my profile and refuses everything else. Every message passes a five-layer guard pipeline built against prompt injection, any free-tier Gemini model can be swapped in with a flag, and it ships as both a terminal CLI and a Next.js web chat on Vercel.",
       "highlights": [
-        "Built with: Google Gemini API, LLMs"
+        "Built with: Python, Google Gemini API, FastAPI, Next.js, TypeScript, Tailwind CSS, pytest, Ruff, mypy, GitHub Actions"
       ],
       "url": "https://anas-uddin-ai.vercel.app/",
       "github": "https://github.com/theanasuddin/Gemini-Context-Guard"
