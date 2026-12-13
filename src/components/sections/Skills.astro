@@ -157,11 +157,11 @@ const SKILL_LABELS: Record<string, string> = {
   JavaScript: "JavaScript",
   TypeScript: "TypeScript",
   React: "React",
-  Node: "Node",
+  Node: "Node.js",
   MySQL: "MySQL",
   Git: "Git",
   GitHub: "GitHub",
-  Next: "Next",
+  Next: "Next.js",
   Tailwind: "Tailwind",
   Swift: "Swift",
   SwiftUI: "SwiftUI",
@@ -171,7 +171,7 @@ const SKILL_LABELS: Record<string, string> = {
   Ubuntu: "Ubuntu",
   RaspberryPi: "Raspberry Pi",
   OS: "OS",
-  Wordpress: "Wordpress",
+  Wordpress: "WordPress",
   Server: "Server",
   DNS: "DNS",
   Network: "Network",
@@ -231,7 +231,7 @@ const SKILL_LABELS: Record<string, string> = {
     <div class="flex flex-col gap-1 mb-3 text-md" x-data="{ expanded: false }">
       <h4>Tools, Frameworks & Strengths</h4>
       
-      <div class="ml-4 text-sm md:after:from-skin-hue dark:md:after:to-skin-hue/0 flex relative flex-col gap-2 max-sm:!h-auto print:!h-auto md:after:bg-gradient-to-t md:after:absolute md:after:bottom-0 md:after:w-full print:after:hidden md:after:h-12 md:after:content-['']" :class="expanded ? 'after:hidden' : ''" x-show="expanded" x-collapse.min.50px>
+      <div id="skills-details" class="ml-4 text-sm relative flex flex-col gap-2 after:pointer-events-none after:absolute after:bottom-0 after:h-12 after:w-full after:bg-gradient-to-t after:from-skin-hue after:content-[''] print:!h-auto print:after:hidden" :class="expanded ? 'after:hidden' : ''" x-show="expanded" x-collapse.min.50px>
         <ul class="text-skin-muted marker:text-skin-hue [&>li]:ml-4 flex list-disc flex-col gap-2 [&>li>a]:text-skin-hue [&>li>a:hover]:text-skin-hue/80">
           {skillPoints.map(point => (
             <li set:html={point}></li>
@@ -239,7 +239,7 @@ const SKILL_LABELS: Record<string, string> = {
         </ul>
       </div>
 
-      <button @click="expanded = !expanded" class="print:hidden group/more w-fit cursor-pointer items-center justify-center gap-1.5 text-xs underline text-skin-muted transition-all hover:text-skin-base flex mt-1 ml-4">
+      <button type="button" @click="expanded = !expanded" :aria-expanded="expanded ? 'true' : 'false'" aria-expanded="false" aria-controls="skills-details" class="print:hidden group/more w-fit cursor-pointer items-center justify-center gap-1.5 text-xs underline text-skin-muted transition-all hover:text-skin-base flex mt-1 ml-4">
         <span x-text="expanded ? 'Show less' : 'Show more'">Show more</span>
         <svg class="w-4 h-4 group-hover/more:translate-y-0.5 duration-200 ease-out" :class="{ 'rotate-180': expanded }" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
           <polyline points="6 9 12 15 18 9"></polyline>
