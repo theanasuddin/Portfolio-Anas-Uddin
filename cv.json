@@ -2,16 +2,16 @@
   "basics": {
     "name": "Anas Uddin",
     "label": "Data & Software Engineer",
-    "tagline": "Data integration, scalable pipelines and applied AI",
+    "tagline": "Data integration, scalable pipelines, and applied AI",
     "availability": "Open to data, software & AI roles",
-    "contactNote": "I'm open to data engineering, software engineering and applied AI roles. Email is the quickest way to reach me, and my CV has the full picture.",
+    "contactNote": "I'm open to data engineering, software engineering, and applied AI roles. Email is the quickest way to reach me, and my CV has the full picture.",
     "image": "/anas_uddin_square.webp",
     "email": "anasuddin44@gmail.com",
     "phone": "+358 44 950 9309",
     "url": "https://www.linkedin.com/in/theanasuddin",
     "cv": "/anas_uddin_cv.pdf",
     "aiAssistant": "https://anas-uddin-ai.vercel.app/",
-    "summary": "Hi, I'm Anas Uddin, a software and data engineer who has recently completed an MSc in Data Science (minor in Software, Web & Cloud Technologies) at Tampere University. I'm passionate about building elegant, scalable, and meaningful digital solutions. With over four years of professional experience, I've worked on enterprise-level projects for clients in Finland and Japan, delivering high-performing, maintainable systems using Java, Spring Boot, Angular, and modern web technologies.\n\nDuring my master's studies, I worked as a Research Assistant in the Database Systems Research Group at Tampere University, contributing to the SECHA research project. My master's thesis designed, built, and evaluated a metadata-driven, LLM-assisted transformation engine for heterogeneous EV charging data, using Python, Apache Spark, Delta Lake, and SQL. It integrated three structurally different data sources into one unified platform, turned most source changes into configuration edits instead of code releases, and showed how documenting data sources makes large language models far more accurate at drafting data mappings.\n\nBeyond code, I'm deeply interested in design, aesthetics, and how technology can blend function with form, whether it's crafting clean architectures, intuitive interfaces, or visually balanced experiences. My approach to software engineering is driven by problem-solving, precision, and continuous learning, from debugging legacy systems to optimizing data-driven solutions.\n\nI'm now looking for roles where I can combine software engineering, data engineering, and AI to build intelligent, scalable, and human-centered systems that not only work efficiently but also feel intuitively right.",
+    "summary": "Hi, I'm Anas Uddin, a software and data engineer. I recently completed an MSc in Data Science, with a minor in Software, Web & Cloud Technologies, at Tampere University. I have more than four years of professional experience, nearly four of them spent building enterprise systems for clients in Finland and Japan with Java, Spring Boot, Angular, and other web technologies.\n\nDuring my master's studies, I worked as a Research Assistant in the Database Systems Research Group at Tampere University, on the SECHA research project. For my thesis, I designed, built, and evaluated a metadata-driven, LLM-assisted transformation engine for heterogeneous EV charging data, using Python, Apache Spark, Delta Lake, and SQL. The engine integrated three structurally different data sources into one platform and turned most source changes into configuration edits instead of code releases. The thesis also showed that large language models draft data mappings far more accurately once each data source is documented.\n\nBeyond code, I'm interested in design and aesthetics, and they shape how I build software: I like clean architecture, intuitive interfaces, and layouts that look balanced. I enjoy problem-solving and careful work, whether I'm debugging a legacy system or speeding up a data pipeline, and I keep learning as I go.\n\nI'm now looking for roles that combine software engineering, data engineering, and AI. I want to build systems that scale and that feel right to the people who use them.",
     "theme": "default",
     "location": {
       "address": "",
@@ -57,23 +57,23 @@
       },
       "startDate": "2026-05-15",
       "endDate": "2026-11-15",
-      "summary": "Research Assistant in the <a href='https://www.tuni.fi/en/tau/research/scaling-ev-charging-solutions-new-values-and-services-collaboration-networks-secha' target='_blank' rel='noopener noreferrer'>SECHA</a> (Scaling EV Charging Solutions for New Values and Services in Collaboration Networks) project, a €4M <a href='https://www.businessfinland.fi/en/' target='_blank' rel='noopener noreferrer'>Business Finland</a> Co-Innovation initiative coordinated by <a href='https://www.tuni.fi/en' target='_blank' rel='noopener noreferrer'>Tampere University</a> in collaboration with <a href='https://www.vttresearch.com/en' target='_blank' rel='noopener noreferrer'>VTT</a> and <a href='https://www.lut.fi/en' target='_blank' rel='noopener noreferrer'>LUT University</a>. The project focuses on enabling scalable, intelligent, and interoperable EV charging ecosystems by integrating heterogeneous data sources across industrial and grid partners.<br><br>My work focused on EV charging data interoperability, where I designed and prototyped data integration frameworks that unify diverse partner systems into a coherent, scalable data platform. The role combined applied research and systems engineering, with an emphasis on energy-efficient data management, interoperability standards, and real-world data pipeline design within smart energy ecosystems.",
+      "summary": "Research Assistant in <a href='https://www.tuni.fi/en/tau/research/scaling-ev-charging-solutions-new-values-and-services-collaboration-networks-secha' target='_blank' rel='noopener noreferrer'>SECHA</a> (Scaling EV Charging Solutions for New Values and Services in Collaboration Networks), a €4M <a href='https://www.businessfinland.fi/en/' target='_blank' rel='noopener noreferrer'>Business Finland</a> Co-Innovation project coordinated by <a href='https://www.tuni.fi/en' target='_blank' rel='noopener noreferrer'>Tampere University</a> in collaboration with <a href='https://www.vttresearch.com/en' target='_blank' rel='noopener noreferrer'>VTT</a> and <a href='https://www.lut.fi/en' target='_blank' rel='noopener noreferrer'>LUT University</a>. The project works on scalable, interoperable EV charging and brings together data from industrial and grid partners.<br><br>I worked on EV charging data interoperability. I designed and prototyped data integration frameworks that bring the partners' different systems into one data platform. The role combined applied research and systems engineering, with a focus on energy-efficient data management, interoperability standards, and pipeline design for real-world energy data.",
       "highlights": [
-        "Research Assistant in the <a href='https://www.tuni.fi/en/tau/research/scaling-ev-charging-solutions-new-values-and-services-collaboration-networks-secha' target='_blank' rel='noopener noreferrer'>SECHA</a> (Scaling EV Charging Solutions for New Values and Services in Collaboration Networks) project, a €4M <a href='https://www.businessfinland.fi/en/' target='_blank' rel='noopener noreferrer'>Business Finland</a> Co-Innovation initiative coordinated by <a href='https://www.tuni.fi/en' target='_blank' rel='noopener noreferrer'>Tampere University</a> in collaboration with <a href='https://www.vttresearch.com/en' target='_blank' rel='noopener noreferrer'>VTT</a> and <a href='https://www.lut.fi/en' target='_blank' rel='noopener noreferrer'>LUT University</a>. The project focuses on enabling scalable, intelligent, and interoperable EV charging ecosystems by integrating heterogeneous data sources across industrial and grid partners.<br><br>My work focused on EV charging data interoperability, where I designed and prototyped data integration frameworks that unify diverse partner systems into a coherent, scalable data platform. The role combined applied research and systems engineering, with an emphasis on energy-efficient data management, interoperability standards, and real-world data pipeline design within smart energy ecosystems."
+        "Research Assistant in <a href='https://www.tuni.fi/en/tau/research/scaling-ev-charging-solutions-new-values-and-services-collaboration-networks-secha' target='_blank' rel='noopener noreferrer'>SECHA</a> (Scaling EV Charging Solutions for New Values and Services in Collaboration Networks), a €4M <a href='https://www.businessfinland.fi/en/' target='_blank' rel='noopener noreferrer'>Business Finland</a> Co-Innovation project coordinated by <a href='https://www.tuni.fi/en' target='_blank' rel='noopener noreferrer'>Tampere University</a> in collaboration with <a href='https://www.vttresearch.com/en' target='_blank' rel='noopener noreferrer'>VTT</a> and <a href='https://www.lut.fi/en' target='_blank' rel='noopener noreferrer'>LUT University</a>. The project works on scalable, interoperable EV charging and brings together data from industrial and grid partners.<br><br>I worked on EV charging data interoperability. I designed and prototyped data integration frameworks that bring the partners' different systems into one data platform. The role combined applied research and systems engineering, with a focus on energy-efficient data management, interoperability standards, and pipeline design for real-world energy data."
       ],
       "responsibilities": [
-        "Conducted research on EV charging data ecosystems, focusing on interoperability challenges across heterogeneous industrial and grid data sources.",
-        "Analyzed and mapped diverse data formats, schemas, and system architectures used by <a href='https://www.tuni.fi/en/tau/research/scaling-ev-charging-solutions-new-values-and-services-collaboration-networks-secha' target='_blank' rel='noopener noreferrer'>SECHA</a> consortium partners, including companies and energy providers.",
-        "Designed and developed a data pipeline to ingest, transform, and standardize EV charging data into a unified platform.",
-        "Developed a reference interoperability framework for EV charging data exchange across stakeholders in the energy ecosystem.",
-        "Collaborated with the <a href='https://dbs-research.github.io/' target='_blank' rel='noopener noreferrer'>Database Systems Research Group</a> (<a href='https://www.tuni.fi/en' target='_blank' rel='noopener noreferrer'>Tampere University</a>) on data-intensive system design, energy-efficient data management, and scalable pipeline architectures.",
-        "Engaged with research and industry stakeholders within the <a href='https://www.tuni.fi/en/tau/research/scaling-ev-charging-solutions-new-values-and-services-collaboration-networks-secha' target='_blank' rel='noopener noreferrer'>SECHA</a> consortium to align technical solutions with real-world energy and mobility use cases.",
-        "Contributed to research outputs, including technical documentation, a Master's thesis, and a co-authored paper accepted for oral presentation at ICICT 2027."
+        "Researched EV charging data ecosystems, especially the interoperability problems between heterogeneous industrial and grid data sources.",
+        "Analyzed and mapped the data formats, schemas, and system architectures of <a href='https://www.tuni.fi/en/tau/research/scaling-ev-charging-solutions-new-values-and-services-collaboration-networks-secha' target='_blank' rel='noopener noreferrer'>SECHA</a> consortium partners, including companies and energy providers.",
+        "Designed and built a data pipeline that ingests, transforms, and standardizes EV charging data on one platform.",
+        "Developed a reference interoperability framework for exchanging EV charging data between stakeholders in the energy sector.",
+        "Worked with the <a href='https://dbs-research.github.io/' target='_blank' rel='noopener noreferrer'>Database Systems Research Group</a> (<a href='https://www.tuni.fi/en' target='_blank' rel='noopener noreferrer'>Tampere University</a>) on data-intensive system design, energy-efficient data management, and scalable pipeline architectures.",
+        "Checked the technical work against real energy and mobility use cases with research and industry partners in the <a href='https://www.tuni.fi/en/tau/research/scaling-ev-charging-solutions-new-values-and-services-collaboration-networks-secha' target='_blank' rel='noopener noreferrer'>SECHA</a> consortium.",
+        "Wrote technical documentation and a Master's thesis, and co-authored a paper accepted for oral presentation at ICICT 2027."
       ],
       "achievements": [
-        "Built and deployed a metadata-driven <a href='https://github.com/secha-project' target='_blank' rel='noopener noreferrer'>interoperability framework</a> on the university's <a href='https://spark.apache.org/' target='_blank' rel='noopener noreferrer'>Apache Spark</a>, <a href='https://delta.io/' target='_blank' rel='noopener noreferrer'>Delta Lake</a> and <a href='https://www.unitycatalog.io/' target='_blank' rel='noopener noreferrer'>Unity Catalog</a> platform, integrating 3 structurally different sources (a power quality meter vendor, a research platform and an EV charger manufacturer) into one canonical table.",
+        "Built and deployed a metadata-driven <a href='https://github.com/secha-project' target='_blank' rel='noopener noreferrer'>interoperability framework</a> on the university's <a href='https://spark.apache.org/' target='_blank' rel='noopener noreferrer'>Apache Spark</a>, <a href='https://delta.io/' target='_blank' rel='noopener noreferrer'>Delta Lake</a>, and <a href='https://www.unitycatalog.io/' target='_blank' rel='noopener noreferrer'>Unity Catalog</a> platform. It integrates 3 structurally different sources (a power quality meter vendor, a research platform, and an EV charger manufacturer) into one canonical table.",
         "Designed a canonical data model for EV charging and power quality measurements, derived from the needs of 7 <a href='https://www.tuni.fi/en/tau/research/scaling-ev-charging-solutions-new-values-and-services-collaboration-networks-secha' target='_blank' rel='noopener noreferrer'>SECHA</a> stakeholders.",
-        "Kept all vendor-specific logic in validated configuration: 8 of 11 tested changes needed only a configuration edit, while the legacy pipeline needed compiled code for 4 and could not express 2 at all.",
+        "Kept all vendor-specific logic in validated configuration: 8 of 11 tested changes needed only a configuration edit; the legacy pipeline needed compiled code for 4 and could not express 2 at all.",
         "Transformed 72M+ source records into 359M standardized rows, with complete record accounting and idempotent reloads.",
         "Onboarded a new kind of data source (charging sessions with no clock time) through generic capabilities only, with zero vendor-specific code.",
         "Benchmarked local and commercial LLMs on drafting data mappings: documenting a source's naming conventions raised accuracy from 38–56% to 78–84%.",
@@ -103,24 +103,24 @@
       },
       "startDate": "2021-10-01",
       "endDate": "2025-06-01",
-      "summary": "As a full-stack software engineer at BJIT, I contributed to large-scale international projects for clients in Finland and Japan, focusing on ERP, education, and laboratory management systems. I specialized in system modernization, full-stack feature delivery, and building maintainable, scalable enterprise solutions using Java Spring Boot and Angular.",
+      "summary": "As a full-stack software engineer at BJIT, I worked on large international projects for clients in Finland and Japan: an ERP, a school meal system, and a laboratory chemical management system. My work was mostly modernizing legacy systems and delivering full-stack features in Java, Spring Boot, and Angular.",
       "highlights": [
-        "As a full-stack software engineer at BJIT, I contributed to large-scale international projects for clients in Finland and Japan, focusing on ERP, education, and laboratory management systems. I specialized in system modernization, full-stack feature delivery, and building maintainable, scalable enterprise solutions using Java Spring Boot and Angular."
+        "As a full-stack software engineer at BJIT, I worked on large international projects for clients in Finland and Japan: an ERP, a school meal system, and a laboratory chemical management system. My work was mostly modernizing legacy systems and delivering full-stack features in Java, Spring Boot, and Angular."
       ],
       "responsibilities": [
-        "Delivered end-to-end features and enhancements for enterprise-grade applications under <a href='https://www.visma.fi/' target='_blank' rel='noopener noreferrer'>Visma Finland</a>, <a href='https://www.gcc.co.jp/' target='_blank' rel='noopener noreferrer'>GCC Corporation</a>, and <a href='https://www.shinetsu.co.jp/en/' target='_blank' rel='noopener noreferrer'>Shin-Etsu Chemical</a>.",
-        "Designed and implemented RESTful APIs, ensured seamless backend-frontend integration, and developed reporting modules.",
-        "Migrated legacy PowerBuilder systems into modern Java Spring Boot-based architectures, improving performance and maintainability.",
-        "Collaborated with cross-cultural Agile/Scrum teams throughout the full SDLC across Finland and Japan, actively participating in code reviews, documentation, and CI/CD workflows.",
-        "Optimized system performance and data handling in both microservices (<a href='https://www.fikuro.fi/' target='_blank' rel='noopener noreferrer'>Fikuro ERP</a>) and monolithic (<a href='https://mealkun.jp/' target='_blank' rel='noopener noreferrer'>Mealkun</a>, RIMS) architectures."
+        "Delivered end-to-end features in enterprise applications for <a href='https://www.visma.fi/' target='_blank' rel='noopener noreferrer'>Visma Finland</a>, <a href='https://www.gcc.co.jp/' target='_blank' rel='noopener noreferrer'>GCC Corporation</a>, and <a href='https://www.shinetsu.co.jp/en/' target='_blank' rel='noopener noreferrer'>Shin-Etsu Chemical</a>.",
+        "Designed and implemented RESTful APIs, connected them to the front ends, and built reporting modules.",
+        "Migrated legacy PowerBuilder systems to Java and Spring Boot, which made them faster and easier to maintain.",
+        "Worked through the full SDLC in cross-cultural Agile/Scrum teams across Finland and Japan, with regular code reviews, documentation, and CI/CD.",
+        "Tuned performance and data handling in both a microservices architecture (<a href='https://www.fikuro.fi/' target='_blank' rel='noopener noreferrer'>Fikuro ERP</a>) and monoliths (<a href='https://mealkun.jp/' target='_blank' rel='noopener noreferrer'>Mealkun</a>, RIMS)."
       ],
       "achievements": [
-        "Named Best Performer of the Year (2023–2024) at BJIT for outstanding professional contribution.",
-        "Delivered critical modules for <a href='https://www.fikuro.fi/' target='_blank' rel='noopener noreferrer'>Fikuro ERP</a>, a high-performance ERP platform for Finnish manufacturing SMEs under <a href='https://www.visma.fi/' target='_blank' rel='noopener noreferrer'>Visma Finland</a>.",
-        "Migrated and modernized the <a href='https://mealkun.jp/' target='_blank' rel='noopener noreferrer'>Mealkun</a> meal management system used by schools across Japan, improving system reliability and user experience.",
-        "Led reporting and API migration efforts for RIMS, a chemical management system by <a href='https://www.shinetsu.co.jp/en/' target='_blank' rel='noopener noreferrer'>Shin-Etsu Chemical</a>, ensuring accurate data handling and modern compliance.",
-        "Contributed to international collaboration success, bridging communication and technical standards between Finnish and Japanese teams.",
-        "Maintained consistent on-time feature delivery and upheld high code quality standards through rigorous testing and peer reviews."
+        "Named Best Performer of the Year (2023–2024) at BJIT.",
+        "Delivered core modules for <a href='https://www.fikuro.fi/' target='_blank' rel='noopener noreferrer'>Fikuro ERP</a>, an ERP for Finnish manufacturing SMEs from <a href='https://www.visma.fi/' target='_blank' rel='noopener noreferrer'>Visma Finland</a>.",
+        "Migrated <a href='https://mealkun.jp/' target='_blank' rel='noopener noreferrer'>Mealkun</a>, a meal management system used by schools across Japan, to a modern web stack and made it more reliable and easier to use.",
+        "Led the reporting and API migration for RIMS, a chemical management system for <a href='https://www.shinetsu.co.jp/en/' target='_blank' rel='noopener noreferrer'>Shin-Etsu Chemical</a>, and kept its data accurate and compliant through the move.",
+        "Acted as a bridge between the Finnish and Japanese teams on communication and technical standards.",
+        "Delivered features on time and kept code quality high through thorough testing and peer reviews."
       ],
       "skills": [
         "Java",
@@ -152,19 +152,19 @@
       },
       "startDate": "2021-03-01",
       "endDate": "2021-09-01",
-      "summary": "At DVL Denim Ltd., I contributed to the company's digital infrastructure by developing both hardware-based and web-based solutions. My role combined hands-on system building, network optimization, and web development to improve data accessibility and online presence.",
+      "summary": "At DVL Denim Ltd., I built hardware and web solutions for the company's digital infrastructure. The role combined hands-on system building, network optimization, and web development, with two goals: easier access to company data and a better online presence.",
       "highlights": [
-        "Built a headless NAS server using Raspberry Pi, Samba, and Ubuntu Linux to enable centralized data storage and retrieval, while exploring computer networks, tools, and protocols to deliver effective networking solutions."
+        "Built a headless NAS server with Raspberry Pi, Samba, and Ubuntu Linux for central data storage and retrieval, and worked with network tools and protocols to improve the company's networking."
       ],
       "responsibilities": [
-        "Designed and deployed a headless NAS (Network-Attached Storage) server using Raspberry Pi, Samba, and Ubuntu, enabling centralized and reliable data storage and retrieval.",
-        "Explored and implemented networking tools and protocols to enhance system connectivity and optimize internal workflows.",
-        "Developed and maintained the company's official website, ensuring consistent performance, usability, and brand alignment."
+        "Designed and deployed a headless NAS (Network-Attached Storage) server with Raspberry Pi, Samba, and Ubuntu, so the company could store and retrieve its data in one reliable place.",
+        "Tried out and set up networking tools and protocols to improve connectivity and internal workflows.",
+        "Built and maintained the company's official website and kept it fast, easy to use, and on brand."
       ],
       "achievements": [
-        "Introduced a low-cost, scalable storage solution that streamlined data management and improved team collaboration.",
-        "Strengthened the company's digital presence through a functional, responsive, and easy-to-manage website.",
-        "Gained in-depth experience in network systems and server configuration, complementing my core software engineering expertise."
+        "Introduced low-cost storage that could grow with the company, which made data easier to manage and share across the team.",
+        "Gave the company a responsive website that was easy to manage.",
+        "Learned network systems and server configuration in depth, alongside my software engineering work."
       ],
       "skills": [
         "Linux",
@@ -195,33 +195,33 @@
       },
       "startDate": "2025-09-16",
       "endDate": null,
-      "summary": "Develop engaging content and share authentic student experiences to inspire, guide, and support prospective applicants from diverse backgrounds about academic programs and campus life.",
+      "summary": "Create content and share real student experiences to help prospective applicants from different backgrounds learn about academic programs and campus life.",
       "highlights": [
-        "Develop engaging content and share authentic student experiences to inspire, guide, and support prospective applicants from diverse backgrounds about academic programs and campus life."
+        "Create content and share real student experiences to help prospective applicants from different backgrounds learn about academic programs and campus life."
       ],
       "responsibilities": [
-        "Create informative and engaging content to showcase authentic student life and provide peer support to potential applicants.",
-        "Answer questions, share personal experiences, and guide prospective students in understanding academic programs, campus life, and community opportunities.",
-        "Inspire and positively influence prospective students from diverse backgrounds to consider Tampere University, helping them make informed decisions about applying.",
-        "Collaborate with the student ambassador team to deliver consistent, genuine, and engaging messaging about university life, enhancing the university's outreach and recruitment impact."
+        "Create content that shows real student life, and give peer support to potential applicants.",
+        "Answer questions, share my own experiences, and help prospective students understand academic programs, campus life, and ways to get involved.",
+        "Encourage prospective students from different backgrounds to consider Tampere University, and help them decide whether to apply.",
+        "Work with the student ambassador team on consistent, honest posts about university life for the university's outreach and recruitment."
       ],
       "achievements": [
-        "Actively contributed to the university's global outreach by sharing authentic student experiences that inspired prospective applicants from diverse cultural backgrounds.",
-        "Helped strengthen Tampere University's international image by producing engaging, informative content about academic life, community, and student culture.",
-        "Fostered meaningful peer connections by providing guidance, encouragement, and firsthand insights to future students navigating study choices and university life."
+        "Contributed to the university's international outreach with real student stories for applicants from many cultures.",
+        "Produced blog posts and Instagram content about academic life, community, and student culture for Tampere University's international audience.",
+        "Gave future students advice, encouragement, and first-hand answers about study choices and university life."
       ],
       "featuredWorks": [
-        "Blog Post: <a href='https://blogs.tuni.fi/studentambassadors/tampere-university/from-dhaka-to-tampere-the-day-i-finally-said-yes-to-my-dream/' target='_blank' rel='noopener noreferrer'><em>From Dhaka to Tampere: The Day I Finally Said 'Yes' to My Dream</em></a><br>Published on the official <a href='https://blogs.tuni.fi/studentambassadors/' target='_blank' rel='noopener noreferrer'>Tampere University Student Ambassadors Blog</a><br><br>A personal narrative highlighting my journey from Dhaka to Tampere, written to inspire and guide prospective international students by sharing authentic insights into the challenges, emotions, and excitement of pursuing studies in Finland.",
-        "Blog Post: <a href='https://blogs.tuni.fi/studentambassadors/studentlife/a-love-letter-to-tampere/' target='_blank' rel='noopener noreferrer'><em>A Love Letter to Tampere</em></a><br>Published on the official <a href='https://blogs.tuni.fi/studentambassadors/' target='_blank' rel='noopener noreferrer'>Tampere University Student Ambassadors Blog</a><br><br>Co-authored with fellow ambassadors, this reflective blog post captures the essence of student life, personal growth, and cultural experiences in Tampere, providing authentic insights and inspiration for prospective students considering the university.",
-        "Photo Carousel: <a href='https://www.instagram.com/tampereuni/p/DSaS-B0ir8X/' target='_blank' rel='noopener noreferrer'><em>Humans of TAU</em></a><br>Published on Tampere University's official <a href='https://www.instagram.com/tampereuni/' target='_blank' rel='noopener noreferrer'>Instagram</a><br><br>Humans of TAU is an Instagram photo carousel featuring students from diverse backgrounds at Tampere University, sharing honest reflections on why they chose TAU and what they've learned along the way. Through real voices and personal stories, it offers an authentic glimpse into student life, community, and learning beyond the classroom.",
-        "Reel: <a href='https://www.instagram.com/reel/DUSq3ukCPX9/' target='_blank' rel='noopener noreferrer'><em>Finnish Phrases You'll Actually Use</em></a><br>Published on Tampere University's official <a href='https://www.instagram.com/tampereuni/' target='_blank' rel='noopener noreferrer'>Instagram</a><br><br>Co-created the Instagram reel 'Finnish Phrases You'll Actually Use' for Tampere University's Instagram page, featuring student interviews on commonly used Finnish words and phrases to help international students navigate everyday life. Contributed to ideation, on-campus filming, and content development.",
-        "Blog Post: <a href='https://blogs.tuni.fi/studentambassadors/studentlife/finnish-friendships-101/' target='_blank' rel='noopener noreferrer'><em>Finnish Friendships 101</em></a><br>Published on the official <a href='https://blogs.tuni.fi/studentambassadors/' target='_blank' rel='noopener noreferrer'>Tampere University Student Ambassadors Blog</a><br><br>This blog post explores how friendships in Finland form slowly, quietly, and meaningfully. It combines personal storytelling, cultural insight, and humor to reflect authentic international student experiences, while highlighting community, diversity, and student life at Tampere University.",
-        "Blog Post: <a href='https://blogs.tuni.fi/studentambassadors/studentlife/things-tau-taught-us-that-are-not-in-the-curriculum/' target='_blank' rel='noopener noreferrer'><em>Things TAU Taught Us That Are Not in the Curriculum</em></a><br>Published on the official <a href='https://blogs.tuni.fi/studentambassadors/' target='_blank' rel='noopener noreferrer'>Tampere University Student Ambassadors Blog</a><br><br>Co-authored a reflective blog post exploring the valuable lessons learned outside the formal curriculum at TAU, such as resilience, independence, time management, and cross-cultural collaboration, through personal experiences as an international student.",
-        "Blog Post: <a href='https://blogs.tuni.fi/studentambassadors/studies/ai-tools-i-use-at-university-daily/' target='_blank' rel='noopener noreferrer'><em>AI Tools I Use at University Daily</em></a><br>Published on the official <a href='https://blogs.tuni.fi/studentambassadors/' target='_blank' rel='noopener noreferrer'>Tampere University Student Ambassadors Blog</a><br><br>Co-authored a blog post on the responsible use of AI in academic life. The piece explores how students from data science and social sciences use AI tools to support learning, enhance productivity, and maintain academic integrity in everyday studies.",
-        "IG Takeover: <a href='https://www.instagram.com/p/DXOog_cEyNv/' target='_blank' rel='noopener noreferrer'><em>First Week vs Now at TAU</em></a><br>On Tampere University's official <a href='https://www.instagram.com/tampereuni/' target='_blank' rel='noopener noreferrer'>Instagram</a><br><br>Took over Tampere University's official Instagram account for a day, creating real-time Stories on campus life, student experiences and everyday moments, and answering followers' questions about studies, accommodation and adjusting to life in Finland. Represented the university's voice to an international student audience while managing live content creation and audience engagement.",
-        "Blog Post: <a href='https://blogs.tuni.fi/studentambassadors/studentlife/learning-the-finnish-way-one-awkward-moment-at-a-time/' target='_blank' rel='noopener noreferrer'><em>Learning the Finnish Way, One Awkward Moment at a Time</em></a><br>Published on the official <a href='https://blogs.tuni.fi/studentambassadors/' target='_blank' rel='noopener noreferrer'>Tampere University Student Ambassadors Blog</a><br><br>Co-authored and published a feature article for Tampere University's Student Ambassador Blog, using personal storytelling and cultural observations to document the journey of adapting to Finnish society as an international student.",
-        "Blog Post: <a href='https://blogs.tuni.fi/studentambassadors/studentlife/student-meals-at-tampere-university-everything-you-need-to-know/' target='_blank' rel='noopener noreferrer'><em>Student Meals at Tampere University: Everything You Need to Know</em></a><br>Published on the official <a href='https://blogs.tuni.fi/studentambassadors/' target='_blank' rel='noopener noreferrer'>Tampere University Student Ambassadors Blog</a><br><br>Co-authored an official Tampere University Student Ambassador blog article that helps students navigate campus dining services, meal subsidies, restaurant options, and dietary choices across university campuses. Conducted research, gathered information from multiple sources, and translated complex practical details into an accessible guide designed to improve the student experience.",
-        "Reel: <a href='https://www.instagram.com/reel/DfpAsn1As2g/' target='_blank' rel='noopener noreferrer'><em>Can You Guess What We Study?</em></a><br>Published on Tampere University's official <a href='https://www.instagram.com/tampereuni/' target='_blank' rel='noopener noreferrer'>Instagram</a><br><br>Co-created an interactive Instagram Reel for Tampere University’s official social media channel, challenging students to guess our fields of study through visual clues before the final reveal. Designed around curiosity, student engagement, and creative storytelling, the reel showcases the diversity of academic disciplines in a fun and relatable way."
+        "Blog Post: <a href='https://blogs.tuni.fi/studentambassadors/tampere-university/from-dhaka-to-tampere-the-day-i-finally-said-yes-to-my-dream/' target='_blank' rel='noopener noreferrer'><em>From Dhaka to Tampere: The Day I Finally Said 'Yes' to My Dream</em></a><br>Published on the official <a href='https://blogs.tuni.fi/studentambassadors/' target='_blank' rel='noopener noreferrer'>Tampere University Student Ambassadors Blog</a><br><br>A personal story about moving from Dhaka to Tampere, written for prospective international students. It covers the hard parts, the emotions, and the excitement of starting studies in Finland.",
+        "Blog Post: <a href='https://blogs.tuni.fi/studentambassadors/studentlife/a-love-letter-to-tampere/' target='_blank' rel='noopener noreferrer'><em>A Love Letter to Tampere</em></a><br>Published on the official <a href='https://blogs.tuni.fi/studentambassadors/' target='_blank' rel='noopener noreferrer'>Tampere University Student Ambassadors Blog</a><br><br>A reflective post, co-authored with fellow ambassadors, about student life, personal growth, and cultural experiences in Tampere, for prospective students considering the university.",
+        "Photo Carousel: <a href='https://www.instagram.com/tampereuni/p/DSaS-B0ir8X/' target='_blank' rel='noopener noreferrer'><em>Humans of TAU</em></a><br>Published on Tampere University's official <a href='https://www.instagram.com/tampereuni/' target='_blank' rel='noopener noreferrer'>Instagram</a><br><br>Humans of TAU is an Instagram photo carousel in which students from different backgrounds explain why they chose TAU and what they have learned since. In their own words, they describe student life, community, and learning outside the classroom.",
+        "Reel: <a href='https://www.instagram.com/reel/DUSq3ukCPX9/' target='_blank' rel='noopener noreferrer'><em>Finnish Phrases You'll Actually Use</em></a><br>Published on Tampere University's official <a href='https://www.instagram.com/tampereuni/' target='_blank' rel='noopener noreferrer'>Instagram</a><br><br>Co-created this reel for Tampere University's Instagram page. Students are interviewed about the Finnish words and phrases they use most, to help international students with everyday life. I helped with the idea, the filming on campus, and the content.",
+        "Blog Post: <a href='https://blogs.tuni.fi/studentambassadors/studentlife/finnish-friendships-101/' target='_blank' rel='noopener noreferrer'><em>Finnish Friendships 101</em></a><br>Published on the official <a href='https://blogs.tuni.fi/studentambassadors/' target='_blank' rel='noopener noreferrer'>Tampere University Student Ambassadors Blog</a><br><br>A post about how friendships in Finland take time to form but run deep. It mixes personal stories, cultural observations, and humor from international student life at Tampere University.",
+        "Blog Post: <a href='https://blogs.tuni.fi/studentambassadors/studentlife/things-tau-taught-us-that-are-not-in-the-curriculum/' target='_blank' rel='noopener noreferrer'><em>Things TAU Taught Us That Are Not in the Curriculum</em></a><br>Published on the official <a href='https://blogs.tuni.fi/studentambassadors/' target='_blank' rel='noopener noreferrer'>Tampere University Student Ambassadors Blog</a><br><br>A co-authored post on what TAU teaches outside the curriculum, such as resilience, independence, time management, and working across cultures, told through our own experiences as international students.",
+        "Blog Post: <a href='https://blogs.tuni.fi/studentambassadors/studies/ai-tools-i-use-at-university-daily/' target='_blank' rel='noopener noreferrer'><em>AI Tools I Use at University Daily</em></a><br>Published on the official <a href='https://blogs.tuni.fi/studentambassadors/' target='_blank' rel='noopener noreferrer'>Tampere University Student Ambassadors Blog</a><br><br>A co-authored post on using AI responsibly at university. Students from data science and the social sciences describe how they use AI tools to learn, get more done, and keep their work honest.",
+        "IG Takeover: <a href='https://www.instagram.com/p/DXOog_cEyNv/' target='_blank' rel='noopener noreferrer'><em>First Week vs Now at TAU</em></a><br>On Tampere University's official <a href='https://www.instagram.com/tampereuni/' target='_blank' rel='noopener noreferrer'>Instagram</a><br><br>Ran Tampere University's official Instagram account for a day. I posted live Stories about campus life, student experiences, and everyday moments, and answered followers' questions about studies, accommodation, and settling into life in Finland. For that day, I spoke for the university to its international student audience.",
+        "Blog Post: <a href='https://blogs.tuni.fi/studentambassadors/studentlife/learning-the-finnish-way-one-awkward-moment-at-a-time/' target='_blank' rel='noopener noreferrer'><em>Learning the Finnish Way, One Awkward Moment at a Time</em></a><br>Published on the official <a href='https://blogs.tuni.fi/studentambassadors/' target='_blank' rel='noopener noreferrer'>Tampere University Student Ambassadors Blog</a><br><br>A co-authored feature on adapting to Finnish society as an international student, told through personal stories and cultural observations.",
+        "Blog Post: <a href='https://blogs.tuni.fi/studentambassadors/studentlife/student-meals-at-tampere-university-everything-you-need-to-know/' target='_blank' rel='noopener noreferrer'><em>Student Meals at Tampere University: Everything You Need to Know</em></a><br>Published on the official <a href='https://blogs.tuni.fi/studentambassadors/' target='_blank' rel='noopener noreferrer'>Tampere University Student Ambassadors Blog</a><br><br>A co-authored guide to eating on campus: dining services, meal subsidies, restaurants, and dietary options across the university's campuses. I gathered the details from several sources and turned them into a guide that is easy to follow.",
+        "Reel: <a href='https://www.instagram.com/reel/DfpAsn1As2g/' target='_blank' rel='noopener noreferrer'><em>Can You Guess What We Study?</em></a><br>Published on Tampere University's official <a href='https://www.instagram.com/tampereuni/' target='_blank' rel='noopener noreferrer'>Instagram</a><br><br>A co-created reel for Tampere University's official Instagram that asks students to guess our fields of study from visual clues before the reveal. It is a light way to show how many different subjects people study at TAU."
       ],
       "skills": [
         "Communication",
@@ -245,26 +245,26 @@
       },
       "startDate": "2026-08-17",
       "endDate": "2026-08-21",
-      "summary": "Volunteered as a Conference Assistant at the European Conference on Educational Research (ECER) 2026 in Tampere, Finland, held from August 17–21, 2026. ECER 2026 brought together 3,600+ participants from more than 80 countries, making it a major international event in educational research. The conference was organized by the European Educational Research Association (EERA) in collaboration with Tampere University and the City of Tampere. This experience gave me the opportunity to step outside my comfort zone, contribute to an international academic event, and see the conference environment from behind the scenes.",
+      "summary": "Volunteered as a Conference Assistant at the European Conference on Educational Research (ECER) 2026 in Tampere, Finland, on August 17–21, 2026. The European Educational Research Association (EERA) organized it with Tampere University and the City of Tampere, and it drew 3,600+ participants from more than 80 countries. The work took me out of my comfort zone and showed me a large academic conference from behind the scenes.",
       "highlights": [
-        "Volunteered as a Conference Assistant at the European Conference on Educational Research (ECER) 2026 in Tampere, Finland, held from August 17–21, 2026. ECER 2026 brought together 3,600+ participants from more than 80 countries, making it a major international event in educational research. The conference was organized by the European Educational Research Association (EERA) in collaboration with Tampere University and the City of Tampere. This experience gave me the opportunity to step outside my comfort zone, contribute to an international academic event, and see the conference environment from behind the scenes."
+        "Volunteered as a Conference Assistant at the European Conference on Educational Research (ECER) 2026 in Tampere, Finland, on August 17–21, 2026. The European Educational Research Association (EERA) organized it with Tampere University and the City of Tampere, and it drew 3,600+ participants from more than 80 countries. The work took me out of my comfort zone and showed me a large academic conference from behind the scenes."
       ],
       "responsibilities": [
-        "Supported reception and assisted participants with general information and guidance.",
-        "Provided wayfinding support across the conference venues.",
-        "Checked rooms before sessions to ensure they were properly prepared.",
-        "Checked rooms after sessions and assisted with university resource management.",
-        "Provided technical support during conference sessions.",
-        "Worked closely with fellow student assistants to help ensure the smooth running of conference activities.",
+        "Staffed the reception desk and answered participants' questions.",
+        "Helped people find their way around the conference venues.",
+        "Checked rooms before sessions to make sure they were ready.",
+        "Checked rooms after sessions and helped manage university resources.",
+        "Gave technical support during sessions.",
+        "Worked with the other student assistants to keep the conference running smoothly.",
         "Assisted participants, researchers, and other attendees throughout the event."
       ],
       "achievements": [
-        "Contributed to the successful delivery of a large-scale international academic conference with thousands of participants.",
-        "Worked as part of a diverse student assistant team in a fast-paced conference environment.",
-        "Developed practical experience in teamwork, communication, event coordination, and problem solving.",
-        "Interacted with professors, researchers, and participants from different countries and academic backgrounds.",
-        "Gained a closer perspective on how researchers and thinkers in education are approaching and discussing the field today.",
-        "Most importantly, gained confidence in my ability to take on unfamiliar responsibilities and contribute effectively outside my usual comfort zone.",
+        "Helped run a large international academic conference with thousands of participants.",
+        "Worked in a diverse team of student assistants at a busy conference.",
+        "Got hands-on experience in teamwork, communication, event coordination, and problem-solving.",
+        "Met professors, researchers, and participants from many countries and academic fields.",
+        "Saw up close how education researchers approach and discuss their field today.",
+        "Most of all, became more confident taking on unfamiliar work outside my comfort zone.",
         "Received the ECER 2026 Conference Assistant certificate on September 1, 2026."
       ],
       "skills": [
@@ -283,22 +283,22 @@
       "url": "https://www.tuni.fi/en",
       "startDate": "2026-08-01",
       "endDate": "2026-12-31",
-      "summary": "Selected as an international student tutor for the Autumn 2026 semester, supporting incoming exchange students as they settle into life in Tampere and become familiar with Finnish university culture. Help students navigate their initial transition by offering practical guidance, sharing local knowledge, and encouraging them to connect with the university community.",
+      "summary": "Selected as an international student tutor for the Autumn 2026 semester. I help incoming exchange students settle into life in Tampere and get used to Finnish university culture: I give advice, share local knowledge, and encourage them to join the university community.",
       "highlights": [
-        "Selected as an international student tutor for the Autumn 2026 semester, supporting incoming exchange students as they settle into life in Tampere and become familiar with Finnish university culture. Help students navigate their initial transition by offering practical guidance, sharing local knowledge, and encouraging them to connect with the university community."
+        "Selected as an international student tutor for the Autumn 2026 semester. I help incoming exchange students settle into life in Tampere and get used to Finnish university culture: I give advice, share local knowledge, and encourage them to join the university community."
       ],
       "responsibilities": [
         "Contact exchange students before arrival, introduce myself, and help them prepare for their first days in Tampere.",
-        "Provide practical support with arrival arrangements, accommodation-related guidance when needed, and navigating university campuses and facilities.",
+        "Help with arrival arrangements, with accommodation questions when needed, and with finding the way around campuses and facilities.",
         "Introduce students to Finnish student life, campus dining, local surroundings, and the university's international community.",
         "Stay in touch with my assigned tutor group, answer everyday questions, and share information about university events and opportunities to get involved.",
-        "Encourage social interaction and help students build connections with fellow exchange students and the wider university community.",
-        "Complete tutor training and apply guidance on intercultural communication to support students from diverse backgrounds."
+        "Help students meet other exchange students and get to know the wider university community.",
+        "Complete tutor training and use its guidance on intercultural communication with students from different backgrounds."
       ],
       "achievements": [
         "Selected as one of the international exchange student tutors at Tampere University for Autumn 2026.",
-        "Contributed to creating a welcoming and supportive first experience for students arriving in a new country and university environment.",
-        "Developed practical experience in intercultural communication, peer mentoring, community building, and student support."
+        "Helped make students' first weeks in a new country and university feel welcoming.",
+        "Gained experience in intercultural communication, peer mentoring, community building, and student support."
       ],
       "skills": [
         "InterculturalCommunication",
@@ -363,55 +363,55 @@
     {
       "name": "Tampere University International Advancement Scholarship",
       "date": "2026-10-01",
-      "issuer": "Received a €1,500 scholarship from Tampere University for completing at least 60 ECTS credits during the first academic year of my MSc in Data Science, recognizing strong academic progress.",
+      "issuer": "Received a €1,500 scholarship from Tampere University for completing at least 60 ECTS credits in the first academic year of my MSc in Data Science.",
       "url": "https://opiskelijanopas.tuni.fi/en/tampere-university/study-right-and-annual-enrolment/tuition-fees-and-scholarships/scholarships-fee-paying-students-admitted-2025-or-earlier"
     },
     {
       "name": "50% Tuition Fee Scholarship (Academic Year 2026-2027)",
       "date": "2026-05-05",
-      "issuer": "Awarded a 50% tuition fee scholarship for the academic year 2026-2027 at Tampere University, granted based on academic performance by completing over 55 ECTS credits during the first year of the Master's Degree Programme.",
+      "issuer": "Awarded a 50% tuition fee scholarship at Tampere University for the academic year 2026-2027, for completing more than 55 ECTS credits in the first year of the Master's Degree Programme.",
       "url": "https://opiskelijanopas.tuni.fi/en/tampere-university/study-right-and-annual-enrolment/tuition-fees-and-scholarships/scholarships-fee-paying-students-admitted-2025-or-earlier"
     },
     {
       "name": "Best Performer of the Year",
       "date": "2024-06-01",
-      "issuer": "Awarded “Best Performer of the Year” (2023-2024) for outstanding professional contribution at BJIT Ltd.",
+      "issuer": "Named Best Performer of the Year (2023-2024) at BJIT Ltd.",
       "url": "https://drive.google.com/file/d/1YRxjtloVRXxqRICq7MUid4YDt8NCfuEB/view?usp=sharing"
     },
     {
       "name": "Java - Gold Level (HackerRank)",
       "date": "2023-03-01",
-      "issuer": "Achieved “5 Star - Gold” badge on HackerRank online judge for language proficiency in Java.",
+      "issuer": "Earned HackerRank's 5 Star (Gold) badge for Java.",
       "url": "https://www.hackerrank.com/profile/theanasuddin"
     },
     {
       "name": "Scrum Team Member Accredited Certification™",
       "date": "2022-01-01",
-      "issuer": "Achieved the “Scrum Team Member Accredited Certification™”, demonstrating strong collaboration and agile development skills.",
+      "issuer": "Earned the Scrum Team Member Accredited Certification™ from the International Scrum Institute.",
       "url": "https://www.scrum-institute.org/badges/14713464368134"
     },
     {
       "name": "Cum Laude",
       "date": "2023-07-01",
-      "issuer": "Graduated with distinction (Cum Laude) for excellent academic performance at North South University.",
+      "issuer": "Graduated Cum Laude from North South University.",
       "url": ""
     },
     {
       "name": "The Google FooBar Challenge",
       "date": "2023-03-01",
-      "issuer": "Challenged by Google FooBar and successfully completed all levels.",
+      "issuer": "Invited to Google's FooBar coding challenge and completed all levels.",
       "url": ""
     },
     {
       "name": "Regional Champion - BdMOC Mathematical Olympiad 2009",
       "date": "2009-02-01",
-      "issuer": "Became the champion of the Regional Mathematical Olympiad organized by BdMOC in 2009.",
+      "issuer": "Won the 2009 Regional Mathematical Olympiad organized by BdMOC.",
       "url": "https://matholympiad.org.bd/"
     },
     {
       "name": "IELTS Academic",
       "date": "2023-12-01",
-      "issuer": "Obtained an overall band score of 7.0.",
+      "issuer": "Overall band score of 7.0.",
       "url": "https://ielts.org/take-a-test/test-types/ielts-academic-test"
     }
   ],
@@ -432,7 +432,7 @@
       "status": "Accepted for Oral Presentation",
       "releaseDate": "2027-02-16",
       "url": "/icict_2027_ev_charging_decision_support_demonstrator.pdf",
-      "summary": "An open, browser-based tool for early EV charging site planning that compares uncontrolled and smart charging under identical assumptions, revealing whether a site is limited by grid capacity, charger availability or concentrated demand.",
+      "summary": "An open, browser-based tool for early EV charging site planning. It compares uncontrolled and smart charging under the same assumptions and shows whether a site is limited by grid capacity, charger availability, or concentrated demand.",
       "links": [
         {
           "label": "Preprint (PDF)",
@@ -466,7 +466,7 @@
     "Legacy Systems & Migration: PowerBuilder → modern Java web stack",
     "Desktop & Mobile Apps: Android (Gradle), Java Swing, Apache Ant",
     "Visual Arts & Creative Coding: Processing (desktop and Android), interactive games and animations",
-    "Strengths: Problem-solving, clean coding, modular design, debugging, rigorous testing, reproducible research, clear technical documentation, and delivering maintainable solutions"
+    "Strengths: Problem-solving, clean and maintainable code, modular design, debugging, thorough testing, reproducible research, and clear technical documentation"
   ],
   "skills": [
     {
@@ -990,7 +990,7 @@
       "category": "Research",
       "featured": true,
       "isActive": false,
-      "description": "The system behind my Master's thesis: a metadata-driven engine that turns raw data from three structurally different EV charging and power quality sources into one canonical Delta Lake table on Tampere University's Spark platform. All vendor logic lives in validated configuration instead of code, so 8 of 11 tested source changes needed only a configuration edit. It transformed 72M+ source records into 359M standardized rows with complete record accounting, and an LLM-assisted mapping workflow showed that documenting a source's naming conventions raises mapping accuracy from 38–56% to 78–84%.",
+      "description": "The system behind my Master's thesis: a metadata-driven engine that turns raw data from three structurally different EV charging and power quality sources into one canonical Delta Lake table on Tampere University's Spark platform. All vendor logic lives in validated configuration instead of code, so 8 of 11 tested source changes needed only a configuration edit. It transformed 72M+ source records into 359M standardized rows with complete record accounting. In an LLM-assisted mapping workflow, documenting a source's naming conventions raised mapping accuracy from 38–56% to 78–84%.",
       "highlights": [
         "Built with: Python, Apache Spark, Delta Lake, Unity Catalog, Pydantic, JSON Schema, YAML, pytest, Mistral AI, NVIDIA NIM"
       ],
@@ -1015,7 +1015,7 @@
       "name": "Fikuro",
       "category": "Professional",
       "isActive": true,
-      "description": "Delivered full-stack features for a robust ERP, enabling scalable operations and real-time reporting for SMEs in Finland.",
+      "description": "Delivered full-stack features for an ERP that SMEs in Finland use to run their operations, with real-time reporting.",
       "highlights": [
         "Built with: Java, Spring Boot, Angular, MariaDB, RabbitMQ, JasperReports, LaunchDarkly, Snowplow"
       ],
@@ -1026,7 +1026,7 @@
       "name": "Mealkun",
       "category": "Professional",
       "isActive": true,
-      "description": "Migrated a legacy system to a modern web stack and added reporting features to streamline school meal management across Japan.",
+      "description": "Migrated a legacy system to a modern web stack and added reporting features for school meal management across Japan.",
       "highlights": [
         "Built with: Java, Spring Boot, Angular, PostgreSQL, JasperReports, PowerBuilder"
       ],
@@ -1037,7 +1037,7 @@
       "name": "RIMS",
       "category": "Professional",
       "isActive": true,
-      "description": "Migrated a legacy PowerBuilder-based laboratory chemical management system to a modern web platform, enhancing usability, maintainability, and operational efficiency for chemical labs in Japan.",
+      "description": "Migrated a legacy PowerBuilder system for managing laboratory chemicals to a modern web platform. Chemical labs in Japan now have a system that is easier to use, easier to maintain, and faster to work with.",
       "highlights": [
         "Built with: Java, Spring Boot, Angular, PostgreSQL, JasperReports, PowerBuilder"
       ],
@@ -1048,7 +1048,7 @@
       "name": "typeRage",
       "category": "Academic",
       "isActive": true,
-      "description": "A web-based speed typing game with three difficulty levels and a modern UI that helps players improve their typing speed and master the keyboard through play. Hosted on GitHub Pages.",
+      "description": "A browser-based speed typing game with three difficulty levels. It helps players type faster and learn the keyboard through play. Hosted on GitHub Pages.",
       "highlights": [
         "Built with: HTML, CSS, Bootstrap, JavaScript, jQuery"
       ],
@@ -1070,7 +1070,7 @@
       "name": "EduChat: Smart AI Tutor",
       "category": "Academic",
       "isActive": false,
-      "description": "An AI learning assistant integrated into Tampere University's Plussa LMS, combining a Retrieval-Augmented Generation (RAG) pipeline with an on-premises LLM for context-aware help, conversational exercises and teacher analytics.<br><br>Over six Scrum sprints and a QA sprint, our team of six shipped an improved chat exercise workflow, the EduLens teacher dashboard with keyword analytics and engagement metrics, notification workflows and multi-format file support, grew the automated test suite to around 500 tests, and deployed the system in the TUNI environment.<br><br>My role: Test Manager, owning test strategy, automated testing and documentation, plus feature work on public chat usability.",
+      "description": "An AI learning assistant in Tampere University's Plussa LMS. It pairs a Retrieval-Augmented Generation (RAG) pipeline with an on-premises LLM to give context-aware help, run conversational exercises, and show teachers analytics.<br><br>Over six Scrum sprints and a QA sprint, our team of six improved the chat exercise workflow and built the EduLens teacher dashboard (keyword analytics and engagement metrics), notification workflows, and support for more file formats. We also grew the automated test suite to around 500 tests and deployed the system in the TUNI environment.<br><br>I was the Test Manager, responsible for test strategy, automated testing, and documentation, and I also worked on making the public chat easier to use.",
       "highlights": [
         "Built with: React, TypeScript, Material UI, Django, Django REST Framework, PostgreSQL, pgvector, Docker, Jest, React Testing Library, LTI, On-premises LLM"
       ],
@@ -1081,7 +1081,7 @@
       "name": "Smart Road Weather Dashboard",
       "category": "Academic",
       "isActive": false,
-      "description": "A lightweight web platform that combines real-time data from Digitraffic and the Finnish Meteorological Institute (FMI) to show live road, traffic and weather conditions across Finland in one place, with interactive maps, live traffic cameras, forecasts, safety alerts and historical analytics.",
+      "description": "A lightweight web platform that combines real-time data from Digitraffic and the Finnish Meteorological Institute (FMI) to show live road, traffic, and weather conditions across Finland in one place. It has interactive maps, live traffic cameras, forecasts, safety alerts, and historical analytics.",
       "highlights": [
         "Built with: React, Redux, Material UI, Recharts, Leaflet, Spring Boot, Docker, Digitraffic API, FMI API, Open-Meteo API"
       ],
@@ -1092,7 +1092,7 @@
       "name": "MovieLens 1M: Recommender Systems",
       "category": "Academic",
       "isActive": false,
-      "description": "A reproducible recommendation framework on the MovieLens 1M dataset, built in a three-person team. We implemented collaborative filtering, matrix factorization, Bayesian Personalized Ranking (BPR), EASE and content-based filtering from scratch.<br><br>Evaluated the trade-offs between accuracy, diversity and catalog coverage through hyperparameter optimization, statistical comparison, and analyses of data sparsity and popularity bias.",
+      "description": "A reproducible recommendation framework on the MovieLens 1M dataset, built in a three-person team. We implemented collaborative filtering, matrix factorization, Bayesian Personalized Ranking (BPR), EASE, and content-based filtering from scratch.<br><br>We then measured the trade-offs between accuracy, diversity, and catalog coverage with hyperparameter optimization, statistical comparison, and analyses of data sparsity and popularity bias.",
       "highlights": [
         "Built with: Python, NumPy, pandas, SciPy, Matplotlib, scikit-learn, pytest, PyYAML, OpenPyXL"
       ],
@@ -1136,7 +1136,7 @@
       "name": "AI Profile Assistant",
       "category": "Personal",
       "isActive": true,
-      "description": "A security-first AI assistant that answers questions about my profile and refuses everything else. Every message passes a five-layer guard pipeline built against prompt injection, any free-tier Gemini model can be swapped in with a flag, and it ships as both a terminal CLI and a Next.js web chat on Vercel.",
+      "description": "An AI assistant that answers questions about my profile and refuses everything else. Every message goes through a five-layer guard pipeline against prompt injection. Any free-tier Gemini model can be swapped in with a flag, and the assistant runs both as a terminal CLI and as a Next.js web chat on Vercel.",
       "highlights": [
         "Built with: Python, Google Gemini API, FastAPI, Next.js, TypeScript, Tailwind CSS, pytest, Ruff, mypy, GitHub Actions"
       ],
