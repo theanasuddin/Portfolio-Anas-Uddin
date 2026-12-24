@@ -1101,6 +1101,28 @@
       "github": "https://github.com/theanasuddin/movielens-recsys"
     },
     {
+      "name": "CareerPilot",
+      "category": "Personal",
+      "featured": true,
+      "isActive": true,
+      "description": "A job search app with an AI agent, for software, data and AI roles in Finland and the rest of Europe. Every four hours it reads the job boards of more than 40 employers and scores each opening against your CV, with rules you can look into. You can give the agent a goal, such as five backend jobs in Tampere that don't need Finnish. It searches, reads the ads and drafts applications, shows each step as it happens, and asks before it changes anything.<br><br>Language models write the letters, and rules check every sentence against the ad and your profile. I rated 40 jobs without seeing their scores, and of the app's top ten I'd apply to nine. It all runs on free plans, and anyone can try it on a made-up person's job search.",
+      "highlights": [
+        "Built with: Python, FastAPI, SQLAlchemy, PostgreSQL, pgvector, OpenAI Agents SDK, Groq, Cloudflare Workers AI, Next.js, TypeScript, Tailwind CSS, Supabase, pytest, Playwright, GitHub Actions"
+      ],
+      "links": [
+        {
+          "label": "Demo without an account",
+          "url": "https://careerpilot-fi.vercel.app/demo"
+        },
+        {
+          "label": "How it's built",
+          "url": "https://github.com/theanasuddin/careerpilot-ai/blob/main/docs/architecture.md"
+        }
+      ],
+      "url": "https://careerpilot-fi.vercel.app/",
+      "github": "https://github.com/theanasuddin/careerpilot-ai"
+    },
+    {
       "name": "Yahtzee™",
       "category": "Personal",
       "isActive": true,
