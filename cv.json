@@ -1115,6 +1115,10 @@
           "url": "https://careerpilot-fi.vercel.app/demo"
         },
         {
+          "label": "Film, 100 seconds",
+          "url": "https://careerpilot-fi.vercel.app/film"
+        },
+        {
           "label": "How it's built",
           "url": "https://github.com/theanasuddin/careerpilot-ai/blob/main/docs/architecture.md"
         }
