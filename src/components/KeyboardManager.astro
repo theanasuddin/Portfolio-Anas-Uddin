@@ -119,6 +119,11 @@ const profilesInfo = profiles.map(({ network, url }) => {
 	const parsedInfo = JSON.parse(info) as Info[];
 	const aiAssistantUrl = hotkeypad.instance.getAttribute("data-ai-assistant") ?? "#";
 
+	// Some browsers block new tabs; use the current one then, so a command never does nothing.
+	const openUrl = (url: string) => {
+		if (!window.open(url, "_blank")) window.location.assign(url);
+	};
+
 	const data = parsedInfo.map(({ url, hotkey, icon, id, section, title }) => {
 		return {
 			id,
@@ -127,11 +132,11 @@ const profilesInfo = profiles.map(({ network, url }) => {
 			hotkey,
 			section,
 			handler: () => {
-				window.open(url, "_blank");
+				openUrl(url);
 			},
 		};
 	});
-	hotkeypad.setCommands([
+	const commands = [
 		{
 			id: "ai-profile",
 			title: "AI Profile Assistant",
@@ -139,7 +144,7 @@ const profilesInfo = profiles.map(({ network, url }) => {
 			hotkey: "ctrl+I",
 			section: "Actions",
 			handler: () => {
-				window.open(aiAssistantUrl, "_blank");
+				openUrl(aiAssistantUrl);
 			},
 		},
 		{
@@ -157,12 +162,51 @@ const profilesInfo = profiles.map(({ network, url }) => {
 			hotkey: "ctrl+P",
 			section: "Actions",
 			handler: () => {
-			const cv = "/anas_uddin_cv.pdf";
-			window.open(cv, "_blank");
-		},
+				openUrl("/anas_uddin_cv.pdf");
+			},
 		},
 		...data,
-	]);
+	];
+	hotkeypad.setCommands(commands);
+
+	// HotKeyPad runs handlers from a 200ms timer, which popup blockers reject because the
+	// tab no longer opens from a user action, and it ignores clicks on a command's icon.
+	// Capture these events first and run the command immediately.
+	const runCommand = (event: Event, hotkey?: string) => {
+		const command = commands.find((command) => command.hotkey === hotkey);
+		if (!command) return;
+		event.preventDefault();
+		event.stopImmediatePropagation();
+		hotkeypad.close();
+		command.handler();
+	};
+
+	hotkeypad.instance.addEventListener(
+		"click",
+		(event) => {
+			const item = (event.target as Element).closest<HTMLElement>("li[data-hotkey]");
+			runCommand(event, item?.dataset.hotkey);
+		},
+		true,
+	);
+
+	hotkeypad.instance.addEventListener(
+		"keydown",
+		(event) => {
+			if (event.ctrlKey || event.metaKey) {
+				const pressed = commands.find(({ hotkey }) => event.code === `Key${hotkey.slice(-1)}`);
+				runCommand(event, pressed?.hotkey);
+			} else if (event.key === "Enter") {
+				// Skip commands hidden by the search, which HotKeyPad can leave highlighted.
+				const visible = [...hotkeypad.instance.querySelectorAll<HTMLElement>("li[data-hotkey]")].filter((item) => item.offsetParent);
+				const item = visible.find((item) => item.hasAttribute("data-active")) ?? visible[0];
+				event.preventDefault();
+				event.stopImmediatePropagation();
+				runCommand(event, item?.dataset.hotkey);
+			}
+		},
+		true,
+	);
 
 	const footerButtons = document.querySelectorAll(".footer-button");
 	footerButtons.forEach((button) => {
