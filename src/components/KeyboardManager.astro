@@ -131,7 +131,7 @@ const profilesInfo = profiles.map(({ network, url }) => {
 			},
 		};
 	});
-	const commands = [
+	hotkeypad.setCommands([
 		{
 			id: "ai-profile",
 			title: "AI Profile Assistant",
@@ -162,30 +162,23 @@ const profilesInfo = profiles.map(({ network, url }) => {
 		},
 		},
 		...data,
-	];
-	hotkeypad.setCommands(commands);
+	]);
 
-	hotkeypad.instance.addEventListener(
-		"click",
-		(event) => {
-			if (!(event.target instanceof Element)) return;
-
-			const item = event.target.closest<HTMLElement>("li[data-hotkey]");
-			if (!item) return;
-
-			const command = commands.find(({ hotkey }) => hotkey === item.dataset.hotkey);
-			if (!command) return;
-
-			event.stopPropagation();
-			event.stopImmediatePropagation();
-			hotkeypad.close();
-			window.setTimeout(() => command.handler(), 200);
-		},
-		true,
-	);
-
-	document.querySelectorAll(".footer-button").forEach((button) => {
-		button.addEventListener("click", () => hotkeypad.open());
+	const footerButtons = document.querySelectorAll(".footer-button");
+	footerButtons.forEach((button) => {
+		button.addEventListener("click", () => {
+			var event = new KeyboardEvent("keydown", {
+				key: "K",
+				code: "KeyK",
+				keyCode: 75,
+				which: 75,
+				ctrlKey: true,
+				altKey: false,
+				shiftKey: false,
+				metaKey: false,
+			});
+			document.dispatchEvent(event);
+		});
 	});
 </script>
 
